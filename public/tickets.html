@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Book a gallery visit."
+        />
+        <title>Tickets — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/account.css?v=20261111-1" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <script src="js/tickets.js?v=20261111-zero-default" defer></script>
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+        <link rel="stylesheet" href="css/tickets.css?v=20261111-child-rule" />
+        <script src="js/ticket-search.js?v=20261111-shop" defer></script>
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+    </head>
+    <body class="page page_inner">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html">On View</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">
+                            Contacts
+                        </a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main" id="main" tabindex="-1">
+                <section class="page-intro"><h1 class="page-intro__title">Tickets</h1><p class="page-intro__description">Plan your visit to Collectiv Gallery.</p></section>
+                <section class="gallery-section" aria-labelledby="ticket-search-title"><h2 class="gallery-section__title" id="ticket-search-title">Find a ticket</h2><form class="form" name="ticket-search" role="search" action="/api/search"><label for="ticket-query">Search by name or description</label><input class="form__input" id="ticket-query" name="q" type="search" maxlength="200" required><button class="button button_primary" type="submit">Search ↗</button><p class="form__status" role="status"></p></form><h3>Recent searches</h3><ul class="session-history__searches" id="ticket-recent-searches"></ul><ul class="search-results" id="ticket-search-results"></ul></section>
+                <section class="account-section" aria-labelledby="ticket-title">
+                    <h2 class="gallery-section__title" id="ticket-title">Gallery admission</h2>
+                    <p id="ticket-price">Loading ticket price…</p>
+                    <p>Monday: closed. Tuesday–Friday: 11:00–19:00. Saturday–Sunday: 10:00–20:00. Choose a two-hour visit.</p>
+                    <form class="form" id="ticket-form">
+                        
+                        <input type="hidden" name="date" id="ticket-date" />
+                        <input type="hidden" name="slot" id="ticket-slot" />
+                        <div class="ticket-picker">
+                            <section class="ticket-calendar" aria-labelledby="ticket-date-label">
+                                <h3 id="ticket-date-label">Choose a date</h3>
+                                <div class="ticket-calendar__nav">
+                                    <button type="button" id="ticket-prev" aria-label="Previous month">←</button>
+                                    <p id="ticket-month" aria-live="polite"></p>
+                                    <button type="button" id="ticket-next" aria-label="Next month">→</button>
+                                </div>
+                                <div class="ticket-calendar__weekdays" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+                                <div class="ticket-calendar__days" id="ticket-days" role="group" aria-label="Visit date"></div>
+                            </section>
+                            <section class="ticket-times" aria-labelledby="ticket-time-label">
+                                <h3 id="ticket-time-label">Choose a time</h3>
+                                <p class="ticket-times__hint">Two-hour visit</p>
+                                <div id="ticket-times" class="ticket-times__grid" role="group" aria-label="Visit time"></div>
+                            </section>
+                        </div>
+                        <fieldset class="ticket-quantities"><legend>Who is visiting?</legend><div id="ticket-quantities"></div><p class="form__hint" id="ticket-children-hint">Children must have an accompanying non-child ticket for the same visit.</p></fieldset>
+                        <p id="ticket-selection" class="ticket-selection" aria-live="polite">Select a date and time for your visit.</p>
+                        <noscript>Please enable JavaScript to choose a date and book a ticket.</noscript>
+                        <p id="ticket-login">Choose tickets now. Sign in when you are ready to buy.</p>
+                        <button class="button button_primary" type="submit" disabled>Add to cart</button>
+                        <p class="form__status" role="status" aria-live="polite"></p>
+                        <a class="text-link" id="ticket-order-link" href="account.html#orders-title" hidden>View your tickets ↗</a>
+                    </form>
+                </section>
+                <section class="account-section"><h2 class="gallery-section__title">Recently viewed tickets</h2><div class="ticket-history" id="ticket-viewed"></div></section>
+            </main>
+        </div>
+        <footer class="account-footer">
+            <p>© Collectiv Gallery</p>
+            <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+        </footer>
+    </body>
+</html>

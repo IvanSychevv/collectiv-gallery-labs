@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Collectiv Gallery — contemporary art, exhibitions and artist conversations in Brooklyn."
+        />
+        <title>Home — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+    <script src="js/ticket-prices.js?v=20261111-shop" defer></script>
+        <link rel="stylesheet" href="css/slider.css?v=20261111-shop" />
+    <script src="js/slider.js?v=20261111-1" defer></script>
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+    </head>
+    <body class="page page_home">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <div class="header__events">
+                <h2 class="header__events-title">Events</h2>
+                <ul class="header__events-list">
+                    <li class="header__event">
+                        <span>Fractured Realities</span>
+                        <time datetime="2026-03-27T19:00">Mar 27th, 7pm</time>
+                        <a href="index.html#events">Workshop</a>
+                    </li>
+                    <li class="header__event">
+                        <span>Echoes of the Void</span>
+                        <time datetime="2026-04-11T11:00">Apr 11th, 11am</time>
+                        <a href="index.html#events">Artist Talk</a>
+                    </li>
+                    <li class="header__event">
+                        <span>Rewired Perceptions</span>
+                        <time datetime="2026-05-02T18:00">May 2nd, 6pm</time>
+                        <a href="index.html#events">Lecture</a>
+                    </li>
+                </ul>
+            </div>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html">On View</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">Contacts</a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main" id="main" tabindex="-1">
+                <!-- Первый экран главной: название, описание и основное изображение. -->
+                <section class="hero">
+                    <h1 class="hero__title">Collectiv Gallery</h1>
+                    <p class="hero__description">
+                        A center for innovative art, offering a dynamic space for both emerging and
+                        established artists.
+                    </p>
+                    <div class="hero-slider" data-hero-slider role="region" aria-roledescription="carousel" aria-label="Gallery highlights">
+                        <img class="hero__image" data-slide src="images/hero.jpg" alt="Featured artwork from Collectiv Gallery" width="1600" height="1150" fetchpriority="high" />
+                        <img class="hero__image" data-slide src="images/painting-1.jpg" alt="Tidal Memory by Sienna Mori" width="800" height="600" hidden />
+                        <img class="hero__image" data-slide src="images/sculpture-1.jpg" alt="Absence, Presence by Simone Lee" width="800" height="600" hidden />
+                        <div class="hero-slider__controls" hidden>
+                            <button type="button" class="hero-slider__arrow" data-slide-prev aria-label="Previous slide">←</button>
+                            <button type="button" class="hero-slider__dot" data-slide-to="0" aria-label="Show slide 1" aria-pressed="true"></button>
+                            <button type="button" class="hero-slider__dot" data-slide-to="1" aria-label="Show slide 2" aria-pressed="false"></button>
+                            <button type="button" class="hero-slider__dot" data-slide-to="2" aria-label="Show slide 3" aria-pressed="false"></button>
+                            <span class="hero-slider__status" data-slide-status role="status" aria-live="polite">1 / 3</span>
+                            <button type="button" class="hero-slider__arrow" data-slide-next aria-label="Next slide">→</button>
+                        </div>
+                    </div>
+                </section>
+                <!-- Подборки работ: section объединяет категорию, а article описывает отдельную работу. -->
+                <section
+                    class="gallery-section"
+                    id="photography"
+                    aria-labelledby="photography-title"
+                >
+                    <div class="gallery-section__header">
+                        <h2 class="gallery-section__title" id="photography-title">Photography</h2>
+                        <a class="text-link" href="exhibitions.html#photography">See more</a>
+                    </div>
+                    <ul class="gallery-section__list gallery-section__list_two">
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-eclipsed-horizons">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=photo-1#feedback"
+                                    aria-label="Ask about Eclipsed Horizons"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/photo-1.jpg"
+                                        alt="Photograph of a mother and child"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Eclipsed Horizons</h3>
+                                </a>
+                                <p class="art-card__artist">Lena Koval</p>
+                            </article>
+                        </li>
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-nighttime-reverie">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=photo-2#feedback"
+                                    aria-label="Ask about Nighttime Reverie"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/photo-2.jpg"
+                                        alt="Photograph of observatory equipment"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Nighttime Reverie</h3>
+                                </a>
+                                <p class="art-card__artist">Miles Grant</p>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="gallery-section" id="painting" aria-labelledby="painting-title">
+                    <div class="gallery-section__header">
+                        <h2 class="gallery-section__title" id="painting-title">
+                            Painting &amp; Drawing
+                        </h2>
+                        <a class="text-link" href="exhibitions.html#painting">See more</a>
+                    </div>
+                    <ul class="gallery-section__list">
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-tidal-memory">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=painting-1#feedback"
+                                    aria-label="Ask about Tidal Memory"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/painting-1.jpg"
+                                        alt="Painting of a whale in a shipyard"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Tidal Memory</h3>
+                                </a>
+                                <p class="art-card__artist">Sienna Mori</p>
+                            </article>
+                        </li>
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-digital-afterglow">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=painting-2#feedback"
+                                    aria-label="Ask about Digital Afterglow"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/painting-2.jpg"
+                                        alt="Futuristic painting of farmland in space"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Digital Afterglow</h3>
+                                </a>
+                                <p class="art-card__artist">Harper Quinn</p>
+                            </article>
+                        </li>
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-urban-disruption">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=painting-3#feedback"
+                                    aria-label="Ask about Urban Disruption"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/painting-3.jpg"
+                                        alt="Painting of farmland seen from above"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Urban Disruption</h3>
+                                </a>
+                                <p class="art-card__artist">Dominic Ward</p>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="gallery-section" id="sculpture" aria-labelledby="sculpture-title">
+                    <div class="gallery-section__header">
+                        <h2 class="gallery-section__title" id="sculpture-title">Sculpture</h2>
+                        <a class="text-link" href="exhibitions.html#sculpture">See more</a>
+                    </div>
+                    <ul class="gallery-section__list">
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-absence-presence">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=sculpture-1#feedback"
+                                    aria-label="Ask about Absence, Presence"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/sculpture-1.jpg"
+                                        alt="Sculpture of a squash with small spheres"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Absence, Presence</h3>
+                                </a>
+                                <p class="art-card__artist">Simone Lee</p>
+                            </article>
+                        </li>
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-turbulent-flow">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=sculpture-2#feedback"
+                                    aria-label="Ask about Turbulent Flow"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/sculpture-2.jpg"
+                                        alt="Circular abstract sculpture on a plinth"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Turbulent Flow</h3>
+                                </a>
+                                <p class="art-card__artist">Kellen Vargas</p>
+                            </article>
+                        </li>
+                        <li class="gallery-section__item">
+                            <article class="art-card" id="work-electric-bloom">
+                                <a
+                                    class="art-card__link"
+                                    href="contacts.html?artwork=sculpture-3#feedback"
+                                    aria-label="Ask about Electric Bloom"
+                                >
+                                    <img
+                                        class="art-card__image"
+                                        src="images/sculpture-3.jpg"
+                                        alt="Colourful three dimensional geometric objects"
+                                        loading="lazy"
+                                        width="800"
+                                        height="600"
+                                    />
+                                    <h3 class="art-card__title">Electric Bloom</h3>
+                                </a>
+                                <p class="art-card__artist">Zane Wilder</p>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <!-- Программа событий. Ссылки ведут к форме вопроса на странице Contacts. -->
+                <section class="calendar" id="events">
+                    <h2 class="calendar__title">This Month</h2>
+                    <ul class="calendar__list">
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Rhythms in Red</h3>
+                                <p class="event-card__date">Mar 8th, 7pm</p>
+                                <p class="event-card__type">Lecture</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Chasing Infinity</h3>
+                                <p class="event-card__date">Mar 12th, 6pm</p>
+                                <p class="event-card__type">Artist Talk</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Veins of the City</h3>
+                                <p class="event-card__date">Mar 15th, 4pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Polarity Shift</h3>
+                                <p class="event-card__date">Mar 16th, 5pm</p>
+                                <p class="event-card__type">Artist Talk</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Invisible Threads</h3>
+                                <p class="event-card__date">Mar 19th, 7pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Rebel Forms</h3>
+                                <p class="event-card__date">Mar 22nd, 6pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Whispers in the Dark</h3>
+                                <p class="event-card__date">Mar 24th, 7pm</p>
+                                <p class="event-card__type">Lecture</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Abstract Geometry</h3>
+                                <p class="event-card__date">Mar 27th, 5pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                    </ul>
+                    <h2 class="calendar__title">Next Month</h2>
+                    <ul class="calendar__list">
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Fractured Realities</h3>
+                                <p class="event-card__date">Mar 27th, 7pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Fractured Realities</h3>
+                                <p class="event-card__date">Apr 11th, 4pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Fractured Realities</h3>
+                                <p class="event-card__date">Apr 15th, 6pm</p>
+                                <p class="event-card__type">Lecture</p>
+                            </a>
+                        </li>
+                        <li class="calendar__item">
+                            <a class="event-card" href="contacts.html#feedback">
+                                <h3 class="event-card__title">Fractured Realities</h3>
+                                <p class="event-card__date">Apr 22nd, 2pm</p>
+                                <p class="event-card__type">Workshop</p>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <!-- Краткая информация о галерее и переход на отдельную страницу About. -->
+                <section class="about">
+                    <img
+                        class="about__image"
+                        src="images/home-about.jpg"
+                        alt="Concrete exterior of Collectiv Gallery"
+                        loading="lazy"
+                        width="924"
+                        height="1251"
+                    />
+                    <div class="about__content">
+                        <h2 class="about__title">About the Gallery</h2>
+                        <p class="about__description">
+                            Collectiv is a dynamic Brooklyn-based contemporary art gallery that
+                            fosters collaboration, experimentation, and dialogue through a diverse
+                            range of innovative exhibitions and programs.
+                        </p>
+                        <a class="text-link" href="about.html">Learn more</a>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <!-- Общий подвал: контакты галереи, часы работы, социальные ссылки и логотипы. -->
+        <footer class="footer">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h2 class="footer__title">Collectiv Gallery</h2>
+                    <address class="footer__text">
+                        <span>147 Candyland Lane,</span>
+                        <span>Brooklyn, NY</span>
+                        <span>11211</span>
+                    </address>
+                    <div class="footer__contact">
+                        <a href="tel:+16465554567">(646) 555-4567</a>
+                        <a href="mailto:hello@figma.com">hello@figma.com</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Hours:</h2>
+                    <p class="footer__text">Monday: Closed</p>
+                    <p class="footer__text">
+                        Tuesday – Friday:
+                        <br />
+                        11:00 AM – 7:00 PM
+                    </p>
+                    <p class="footer__text">
+                        Saturday – Sunday:
+                        <br />
+                        10:00 AM – 8:00 PM
+                    </p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Admission:</h2>
+                    <p class="footer__text" data-admission-price="general">General: $15</p>
+                    <p class="footer__text" data-admission-price="concession">Students &amp; Seniors: $10</p>
+                    <p class="footer__text" data-admission-price="child">Children under 12: Free</p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Membership</h2>
+                    <p class="footer__text">
+                        Saturday and Sunday mornings from 9:30 to 10:30 a.m., select galleries are
+                        open to members and their guests only.
+                    </p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <ul class="footer__socials">
+                    <li><a href="https://x.com/figma">Twitter</a></li>
+                    <li><a href="https://www.instagram.com/figma/">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/figmadesign/">Facebook</a></li>
+                </ul>
+                <div class="footer__legal">
+                    <p>©All Rights Reserved</p>
+                    <a href="contacts.html#privacy">Accessibility</a>
+                    <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+                </div>
+            </div>
+            <div class="footer__branding" aria-hidden="true">
+                <div class="footer__circle">
+                    <img src="images/collectiv-white.svg" alt="" width="225" height="56" />
+                </div>
+                <div class="footer__square">
+                    <img src="images/collectiv-arrow.svg" alt="" width="38" height="23" />
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

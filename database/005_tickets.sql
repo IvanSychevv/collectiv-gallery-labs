@@ -1,0 +1,2 @@
+ALTER TABLE order_items ADD COLUMN IF NOT EXISTS visit_date DATE;
+ALTER TABLE order_items ADD COLUMN IF NOT EXISTS visit_slot VARCHAR(20);

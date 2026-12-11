@@ -1,0 +1,36 @@
+/* Google Fonts подключает веб-шрифты. Ниже зарегистрированы локальные копии для работы без интернета. */
+@import url("https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;1,400;1,500&display=swap");
+/* @font-face задаёт имя шрифта и путь к файлу. ../ поднимается из css в корень проекта. */
+/* Rethink Sans — основной шрифт. Диапазон 100 900 поддерживается одним вариативным файлом. */
+@font-face {
+    font-family: "Rethink Sans Local";
+    src: url("../fonts/RethinkSans_wght__1.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+/* Обычное начертание Spectral: используется для крупных описаний. */
+@font-face {
+    font-family: "Spectral Local";
+    src: url("../fonts/Spectral-Regular_2.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+/* Курсив Spectral: браузер выбирает его при font-style: italic и весе 400. */
+@font-face {
+    font-family: "Spectral Local";
+    src: url("../fonts/Spectral-Italic_2.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+}
+
+/* Более плотный курсив: font-weight: 500 для названий работ. */
+@font-face {
+    font-family: "Spectral Local";
+    src: url("../fonts/Spectral-MediumItalic_2.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 500;
+    font-display: swap;
+}

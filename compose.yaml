@@ -1,0 +1,30 @@
+name: art-gallery
+services:
+  db:
+    image: postgres:17
+    container_name: art_gallery_db
+    environment:
+      POSTGRES_DB: art_gallery
+      POSTGRES_USER: gallery
+      POSTGRES_PASSWORD: gallery_local_lab
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - gallery_data:/var/lib/postgresql/data
+      - ./database/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+      - ./database/002_http_sessions.sql:/docker-entrypoint-initdb.d/002_http_sessions.sql:ro
+      - ./database/003_cart_items.sql:/docker-entrypoint-initdb.d/003_cart_items.sql:ro
+      - ./database/004_orders.sql:/docker-entrypoint-initdb.d/004_orders.sql:ro
+      - ./database/005_tickets.sql:/docker-entrypoint-initdb.d/005_tickets.sql:ro
+      - ./database/006_ticket_types.sql:/docker-entrypoint-initdb.d/006_ticket_types.sql:ro
+      - ./database/007_ticket_shop.sql:/docker-entrypoint-initdb.d/007_ticket_shop.sql:ro
+      - ./database/008_artists.sql:/docker-entrypoint-initdb.d/008_artists.sql:ro
+      - ./database/009_remove_unused_tables.sql:/docker-entrypoint-initdb.d/009_remove_unused_tables.sql:ro
+      - ./database/010_static_gallery.sql:/docker-entrypoint-initdb.d/010_static_gallery.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gallery -d art_gallery"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  gallery_data:

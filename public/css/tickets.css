@@ -1,0 +1,23 @@
+#ticket-form { max-width:920px; }
+#ticket-price { margin:14px 0 8px; font-size:22px; }
+.ticket-picker { display:grid; grid-template-columns:minmax(280px,1.1fr) minmax(230px,1fr); gap:32px; margin-top:8px; }
+.ticket-calendar,.ticket-times { min-width:0; padding:24px; border:1px solid var(--color-border); }
+.ticket-picker h3 { font-size:18px; margin-bottom:20px; }
+.ticket-calendar__nav { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:16px; }
+.ticket-calendar__nav p { font-size:17px; font-weight:500; }
+.ticket-calendar__nav button { min-width:40px; height:40px; border:1px solid var(--color-border); background:#fff; color:var(--color-text); font-size:20px; }
+.ticket-calendar__weekdays,.ticket-calendar__days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+.ticket-calendar__weekdays { color:var(--color-secondary); font-size:12px; text-align:center; margin-bottom:8px; }
+.ticket-calendar__days button { min-width:0; min-height:40px; aspect-ratio:1; border:1px solid transparent; background:#fff; color:var(--color-text); border-radius:50%; font-size:15px; }
+.ticket-calendar__days button[data-today] { border-color:var(--color-border); }
+.ticket-calendar__days button[aria-pressed="true"],.ticket-times__grid button[aria-pressed="true"] { background:var(--color-accent); border-color:var(--color-accent); color:#fff; }
+.ticket-picker button:disabled { color:#b8b8b8; cursor:default; }
+.ticket-picker button:not(:disabled):not([aria-pressed="true"]):hover { background:#f0f2ff; border-color:var(--color-accent); }
+.ticket-times__hint { color:var(--color-secondary); font-size:14px; margin-bottom:20px; }
+.ticket-times__grid { display:grid; gap:10px; }
+.ticket-times__grid button { min-height:48px; border:1px solid var(--color-border); background:#fff; color:var(--color-text); font-size:16px; }
+.ticket-selection { padding:18px 20px; background:#f4f5ff; line-height:1.5; }
+@media(max-width:1100px) { .ticket-picker { grid-template-columns:minmax(0,1fr); gap:20px; } .ticket-times__grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:400px) { .ticket-calendar,.ticket-times { padding:16px; } .ticket-calendar__days { gap:2px; } .ticket-calendar__days button { min-height:36px; } }
+
+.ticket-quantities{border:0;padding:0;margin:24px 0 32px}.ticket-quantities legend{font-size:20px;margin-bottom:12px}.ticket-quantity{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #ddd}.ticket-quantity__price{display:block;color:#666;font-size:14px;margin-top:6px}.ticket-quantity__controls{display:flex;align-items:center;gap:8px}.ticket-quantity__controls button{width:40px;height:40px;border:1px solid #ddd;background:#fff;color:var(--color-accent);font-size:24px}.ticket-quantity__controls button:disabled{color:#bbb}.ticket-quantity__controls input{width:48px;height:40px;text-align:center;border:0;background:#f4f4f4;font:inherit;appearance:textfield}.ticket-quantity__controls input::-webkit-inner-spin-button{appearance:none}@media(max-width:400px){.ticket-quantity{gap:8px}.ticket-quantity__controls{gap:2px}.ticket-quantity__controls button{width:36px}}

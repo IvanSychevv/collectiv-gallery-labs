@@ -1,0 +1,222 @@
+[
+  {
+    "alias": "fractured-light",
+    "name": "Fractured Light",
+    "artist": "Nova Pierce",
+    "image": "images/catalog-fractured-light.jpg",
+    "price": "1400.00",
+    "year": "2024",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "synaptic-pulse",
+    "name": "Synaptic Pulse",
+    "artist": "Orion Fisk",
+    "image": "images/catalog-synaptic-pulse.jpg",
+    "price": "8200.00",
+    "year": "2016",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "shifting-skies",
+    "name": "Shifting Skies",
+    "artist": "Aiden Cross",
+    "image": "images/catalog-shifting-skies.jpg",
+    "price": "5700.00",
+    "year": "2017",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "invisible-layers",
+    "name": "Invisible Layers",
+    "artist": "Mira Blackwell",
+    "image": "images/catalog-invisible-layers.jpg",
+    "price": "2600.00",
+    "year": "2025",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "gardener",
+    "name": "Gardener",
+    "artist": "Skylar Faye",
+    "image": "images/catalog-gardener.jpg",
+    "price": "4800.00",
+    "year": "2019",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "labyrinth-of-silence",
+    "name": "Labyrinth of Silence",
+    "artist": "Calla Grey",
+    "image": "images/catalog-labyrinth-of-silence.jpg",
+    "price": "820.00",
+    "year": "2011",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "silent-paradox",
+    "name": "Silent Paradox",
+    "artist": "Roman Knight",
+    "image": "images/catalog-silent-paradox.jpg",
+    "price": "1200.00",
+    "year": "2022",
+    "category": "painting",
+    "categoryName": "Painting & Drawing"
+  },
+  {
+    "alias": "gym-floor",
+    "name": "Gym Floor",
+    "artist": "Sienna Mori",
+    "image": "images/catalog-gym-floor.jpg",
+    "price": "5200.00",
+    "year": "2024",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "urban-mirage",
+    "name": "Urban Mirage",
+    "artist": "Elijah Ruiz",
+    "image": "images/catalog-urban-mirage.jpg",
+    "price": "950.00",
+    "year": "2019",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "big-biscuit",
+    "name": "Big Biscuit",
+    "artist": "Cassia Storm",
+    "image": "images/catalog-big-biscuit.jpg",
+    "price": "1900.00",
+    "year": "2025",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "cracks-in-the-fabric",
+    "name": "Cracks in the Fabric",
+    "artist": "Nova Stroud",
+    "image": "images/catalog-cracks-in-the-fabric.jpg",
+    "price": "2700.00",
+    "year": "2024",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "back-ink",
+    "name": "Back Ink",
+    "artist": "Allegra Holt",
+    "image": "images/catalog-back-ink.jpg",
+    "price": "3100.00",
+    "year": "2012",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "beneath-the-surface",
+    "name": "Beneath the Surface",
+    "artist": "Asher Cole",
+    "image": "images/catalog-beneath-the-surface.jpg",
+    "price": "9200.00",
+    "year": "2015",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "embrace",
+    "name": "Embrace",
+    "artist": "Lyla Avery",
+    "image": "images/catalog-embrace.jpg",
+    "price": "840.00",
+    "year": "2021",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "the-quiet-riot",
+    "name": "The Quiet Riot",
+    "artist": "Leo Carter",
+    "image": "images/catalog-the-quiet-riot.jpg",
+    "price": "4500.00",
+    "year": "2008",
+    "category": "photography",
+    "categoryName": "Photography"
+  },
+  {
+    "alias": "tension",
+    "name": "Tension",
+    "artist": "Roman Ashford",
+    "image": "images/catalog-tension.jpg",
+    "price": "2300.00",
+    "year": "2016",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "absence-presence",
+    "name": "Absence, Presence",
+    "artist": "Simone Lee",
+    "image": "images/catalog-absence-presence.jpg",
+    "price": "4600.00",
+    "year": "2023",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "turbulent-flow",
+    "name": "Turbulent Flow",
+    "artist": "Kellen Vargas",
+    "image": "images/catalog-turbulent-flow.jpg",
+    "price": "9200.00",
+    "year": "2025",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "awake",
+    "name": "Awake",
+    "artist": "Finn Larson",
+    "image": "images/catalog-awake.jpg",
+    "price": "10300.00",
+    "year": "2014",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "electric-bloom",
+    "name": "Electric Bloom",
+    "artist": "Zane Wilder",
+    "image": "images/catalog-electric-bloom.jpg",
+    "price": "12900.00",
+    "year": "2021",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "disrupted-eden",
+    "name": "Disrupted Eden",
+    "artist": "Sage Andrew",
+    "image": "images/catalog-disrupted-eden.jpg",
+    "price": "4800.00",
+    "year": "2022",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  },
+  {
+    "alias": "convergence-of-time",
+    "name": "Convergence of Time",
+    "artist": "Zia Ward",
+    "image": "images/catalog-convergence-of-time.jpg",
+    "price": "10800.00",
+    "year": "2018",
+    "category": "sculpture",
+    "categoryName": "Sculpture"
+  }
+]

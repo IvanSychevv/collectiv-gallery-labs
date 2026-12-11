@@ -1,0 +1,640 @@
+[
+  {
+    "id": "1",
+    "manufacturer_id": "1",
+    "category_id": "1",
+    "name": "Fractured Light",
+    "alias": "fractured-light",
+    "short_description": "Fractured Light by Nova Pierce. Painting & Drawing, 2024.",
+    "description": "Fractured Light by Nova Pierce. Painting & Drawing, 2024.",
+    "price": "1400.00",
+    "image": "images/catalog-fractured-light.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Nova Pierce",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2024",
+    "properties": [
+      {
+        "id": 1,
+        "product_id": 1,
+        "property_name": "year",
+        "property_value": "2024",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2",
+    "manufacturer_id": "2",
+    "category_id": "1",
+    "name": "Synaptic Pulse",
+    "alias": "synaptic-pulse",
+    "short_description": "Synaptic Pulse by Orion Fisk. Painting & Drawing, 2016.",
+    "description": "Synaptic Pulse by Orion Fisk. Painting & Drawing, 2016.",
+    "price": "8200.00",
+    "image": "images/catalog-synaptic-pulse.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Orion Fisk",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2016",
+    "properties": [
+      {
+        "id": 2,
+        "product_id": 2,
+        "property_name": "year",
+        "property_value": "2016",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3",
+    "manufacturer_id": "3",
+    "category_id": "1",
+    "name": "Shifting Skies",
+    "alias": "shifting-skies",
+    "short_description": "Shifting Skies by Aiden Cross. Painting & Drawing, 2017.",
+    "description": "Shifting Skies by Aiden Cross. Painting & Drawing, 2017.",
+    "price": "5700.00",
+    "image": "images/catalog-shifting-skies.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Aiden Cross",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2017",
+    "properties": [
+      {
+        "id": 3,
+        "product_id": 3,
+        "property_name": "year",
+        "property_value": "2017",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4",
+    "manufacturer_id": "4",
+    "category_id": "1",
+    "name": "Invisible Layers",
+    "alias": "invisible-layers",
+    "short_description": "Invisible Layers by Mira Blackwell. Painting & Drawing, 2025.",
+    "description": "Invisible Layers by Mira Blackwell. Painting & Drawing, 2025.",
+    "price": "2600.00",
+    "image": "images/catalog-invisible-layers.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Mira Blackwell",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2025",
+    "properties": [
+      {
+        "id": 4,
+        "product_id": 4,
+        "property_name": "year",
+        "property_value": "2025",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5",
+    "manufacturer_id": "5",
+    "category_id": "1",
+    "name": "Gardener",
+    "alias": "gardener",
+    "short_description": "Gardener by Skylar Faye. Painting & Drawing, 2019.",
+    "description": "Gardener by Skylar Faye. Painting & Drawing, 2019.",
+    "price": "4800.00",
+    "image": "images/catalog-gardener.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Skylar Faye",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2019",
+    "properties": [
+      {
+        "id": 5,
+        "product_id": 5,
+        "property_name": "year",
+        "property_value": "2019",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6",
+    "manufacturer_id": "6",
+    "category_id": "1",
+    "name": "Labyrinth of Silence",
+    "alias": "labyrinth-of-silence",
+    "short_description": "Labyrinth of Silence by Calla Grey. Painting & Drawing, 2011.",
+    "description": "Labyrinth of Silence by Calla Grey. Painting & Drawing, 2011.",
+    "price": "820.00",
+    "image": "images/catalog-labyrinth-of-silence.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Calla Grey",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2011",
+    "properties": [
+      {
+        "id": 6,
+        "product_id": 6,
+        "property_name": "year",
+        "property_value": "2011",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7",
+    "manufacturer_id": "7",
+    "category_id": "1",
+    "name": "Silent Paradox",
+    "alias": "silent-paradox",
+    "short_description": "Silent Paradox by Roman Knight. Painting & Drawing, 2022.",
+    "description": "Silent Paradox by Roman Knight. Painting & Drawing, 2022.",
+    "price": "1200.00",
+    "image": "images/catalog-silent-paradox.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Roman Knight",
+    "category": "Painting & Drawing",
+    "category_alias": "painting",
+    "year": "2022",
+    "properties": [
+      {
+        "id": 7,
+        "product_id": 7,
+        "property_name": "year",
+        "property_value": "2022",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8",
+    "manufacturer_id": "8",
+    "category_id": "8",
+    "name": "Gym Floor",
+    "alias": "gym-floor",
+    "short_description": "Gym Floor by Sienna Mori. Photography, 2024.",
+    "description": "Gym Floor by Sienna Mori. Photography, 2024.",
+    "price": "5200.00",
+    "image": "images/catalog-gym-floor.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Sienna Mori",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2024",
+    "properties": [
+      {
+        "id": 8,
+        "product_id": 8,
+        "property_name": "year",
+        "property_value": "2024",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9",
+    "manufacturer_id": "9",
+    "category_id": "8",
+    "name": "Urban Mirage",
+    "alias": "urban-mirage",
+    "short_description": "Urban Mirage by Elijah Ruiz. Photography, 2019.",
+    "description": "Urban Mirage by Elijah Ruiz. Photography, 2019.",
+    "price": "950.00",
+    "image": "images/catalog-urban-mirage.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Elijah Ruiz",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2019",
+    "properties": [
+      {
+        "id": 9,
+        "product_id": 9,
+        "property_name": "year",
+        "property_value": "2019",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "10",
+    "manufacturer_id": "10",
+    "category_id": "8",
+    "name": "Big Biscuit",
+    "alias": "big-biscuit",
+    "short_description": "Big Biscuit by Cassia Storm. Photography, 2025.",
+    "description": "Big Biscuit by Cassia Storm. Photography, 2025.",
+    "price": "1900.00",
+    "image": "images/catalog-big-biscuit.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Cassia Storm",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2025",
+    "properties": [
+      {
+        "id": 10,
+        "product_id": 10,
+        "property_name": "year",
+        "property_value": "2025",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "11",
+    "manufacturer_id": "11",
+    "category_id": "8",
+    "name": "Cracks in the Fabric",
+    "alias": "cracks-in-the-fabric",
+    "short_description": "Cracks in the Fabric by Nova Stroud. Photography, 2024.",
+    "description": "Cracks in the Fabric by Nova Stroud. Photography, 2024.",
+    "price": "2700.00",
+    "image": "images/catalog-cracks-in-the-fabric.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Nova Stroud",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2024",
+    "properties": [
+      {
+        "id": 11,
+        "product_id": 11,
+        "property_name": "year",
+        "property_value": "2024",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "12",
+    "manufacturer_id": "12",
+    "category_id": "8",
+    "name": "Back Ink",
+    "alias": "back-ink",
+    "short_description": "Back Ink by Allegra Holt. Photography, 2012.",
+    "description": "Back Ink by Allegra Holt. Photography, 2012.",
+    "price": "3100.00",
+    "image": "images/catalog-back-ink.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Allegra Holt",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2012",
+    "properties": [
+      {
+        "id": 12,
+        "product_id": 12,
+        "property_name": "year",
+        "property_value": "2012",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "13",
+    "manufacturer_id": "13",
+    "category_id": "8",
+    "name": "Beneath the Surface",
+    "alias": "beneath-the-surface",
+    "short_description": "Beneath the Surface by Asher Cole. Photography, 2015.",
+    "description": "Beneath the Surface by Asher Cole. Photography, 2015.",
+    "price": "9200.00",
+    "image": "images/catalog-beneath-the-surface.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Asher Cole",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2015",
+    "properties": [
+      {
+        "id": 13,
+        "product_id": 13,
+        "property_name": "year",
+        "property_value": "2015",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "14",
+    "manufacturer_id": "14",
+    "category_id": "8",
+    "name": "Embrace",
+    "alias": "embrace",
+    "short_description": "Embrace by Lyla Avery. Photography, 2021.",
+    "description": "Embrace by Lyla Avery. Photography, 2021.",
+    "price": "840.00",
+    "image": "images/catalog-embrace.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Lyla Avery",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2021",
+    "properties": [
+      {
+        "id": 14,
+        "product_id": 14,
+        "property_name": "year",
+        "property_value": "2021",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "15",
+    "manufacturer_id": "15",
+    "category_id": "8",
+    "name": "The Quiet Riot",
+    "alias": "the-quiet-riot",
+    "short_description": "The Quiet Riot by Leo Carter. Photography, 2008.",
+    "description": "The Quiet Riot by Leo Carter. Photography, 2008.",
+    "price": "4500.00",
+    "image": "images/catalog-the-quiet-riot.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Leo Carter",
+    "category": "Photography",
+    "category_alias": "photography",
+    "year": "2008",
+    "properties": [
+      {
+        "id": 15,
+        "product_id": 15,
+        "property_name": "year",
+        "property_value": "2008",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "16",
+    "manufacturer_id": "16",
+    "category_id": "16",
+    "name": "Tension",
+    "alias": "tension",
+    "short_description": "Tension by Roman Ashford. Sculpture, 2016.",
+    "description": "Tension by Roman Ashford. Sculpture, 2016.",
+    "price": "2300.00",
+    "image": "images/catalog-tension.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Roman Ashford",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2016",
+    "properties": [
+      {
+        "id": 16,
+        "product_id": 16,
+        "property_name": "year",
+        "property_value": "2016",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "17",
+    "manufacturer_id": "17",
+    "category_id": "16",
+    "name": "Absence, Presence",
+    "alias": "absence-presence",
+    "short_description": "Absence, Presence by Simone Lee. Sculpture, 2023.",
+    "description": "Absence, Presence by Simone Lee. Sculpture, 2023.",
+    "price": "4600.00",
+    "image": "images/catalog-absence-presence.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Simone Lee",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2023",
+    "properties": [
+      {
+        "id": 17,
+        "product_id": 17,
+        "property_name": "year",
+        "property_value": "2023",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "18",
+    "manufacturer_id": "18",
+    "category_id": "16",
+    "name": "Turbulent Flow",
+    "alias": "turbulent-flow",
+    "short_description": "Turbulent Flow by Kellen Vargas. Sculpture, 2025.",
+    "description": "Turbulent Flow by Kellen Vargas. Sculpture, 2025.",
+    "price": "9200.00",
+    "image": "images/catalog-turbulent-flow.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Kellen Vargas",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2025",
+    "properties": [
+      {
+        "id": 18,
+        "product_id": 18,
+        "property_name": "year",
+        "property_value": "2025",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "19",
+    "manufacturer_id": "19",
+    "category_id": "16",
+    "name": "Awake",
+    "alias": "awake",
+    "short_description": "Awake by Finn Larson. Sculpture, 2014.",
+    "description": "Awake by Finn Larson. Sculpture, 2014.",
+    "price": "10300.00",
+    "image": "images/catalog-awake.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Finn Larson",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2014",
+    "properties": [
+      {
+        "id": 19,
+        "product_id": 19,
+        "property_name": "year",
+        "property_value": "2014",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "20",
+    "manufacturer_id": "20",
+    "category_id": "16",
+    "name": "Electric Bloom",
+    "alias": "electric-bloom",
+    "short_description": "Electric Bloom by Zane Wilder. Sculpture, 2021.",
+    "description": "Electric Bloom by Zane Wilder. Sculpture, 2021.",
+    "price": "12900.00",
+    "image": "images/catalog-electric-bloom.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Zane Wilder",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2021",
+    "properties": [
+      {
+        "id": 20,
+        "product_id": 20,
+        "property_name": "year",
+        "property_value": "2021",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "21",
+    "manufacturer_id": "21",
+    "category_id": "16",
+    "name": "Disrupted Eden",
+    "alias": "disrupted-eden",
+    "short_description": "Disrupted Eden by Sage Andrew. Sculpture, 2022.",
+    "description": "Disrupted Eden by Sage Andrew. Sculpture, 2022.",
+    "price": "4800.00",
+    "image": "images/catalog-disrupted-eden.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Sage Andrew",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2022",
+    "properties": [
+      {
+        "id": 21,
+        "product_id": 21,
+        "property_name": "year",
+        "property_value": "2022",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "22",
+    "manufacturer_id": "22",
+    "category_id": "16",
+    "name": "Convergence of Time",
+    "alias": "convergence-of-time",
+    "short_description": "Convergence of Time by Zia Ward. Sculpture, 2018.",
+    "description": "Convergence of Time by Zia Ward. Sculpture, 2018.",
+    "price": "10800.00",
+    "image": "images/catalog-convergence-of-time.jpg",
+    "available": true,
+    "meta_keywords": "",
+    "meta_description": "",
+    "meta_title": "",
+    "artist": "Zia Ward",
+    "category": "Sculpture",
+    "category_alias": "sculpture",
+    "year": "2018",
+    "properties": [
+      {
+        "id": 22,
+        "product_id": 22,
+        "property_name": "year",
+        "property_value": "2018",
+        "property_price": 0
+      }
+    ],
+    "images": []
+  }
+]

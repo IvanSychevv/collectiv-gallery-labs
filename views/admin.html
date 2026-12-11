@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Manage your Collectiv Gallery account."
+        />
+        <title>Admin — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/account.css?v=20261111-1" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <script src="js/admin.js?v=20261111-no-image" defer></script>
+        <link rel="stylesheet" href="css/admin.css?v=20261111-redesign">
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+    </head>
+    <body class="page page_inner admin-page">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html">On View</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">
+                            Contacts
+                        </a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html" aria-current="page">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main" id="main" tabindex="-1">
+<section class="page-intro admin-intro"><p class="admin-eyebrow">COLLECTIV GALLERY</p><div class="admin-intro__row"><div><h1 class="page-intro__title">Admin</h1><p class="page-intro__description">Tickets, people and reviews. All in one place.</p></div><a class="admin-back" href="account.html">Back to account ↗</a></div></section>
+<nav class="admin-nav" aria-label="Admin sections"><a href="#admin-tickets-section">Tickets</a><a href="#admin-users-section">Users</a><a href="#admin-reviews-section">Reviews</a></nav>
+<p id="admin-status" class="form__status" role="status" aria-live="polite">Loading…</p>
+<section class="account-section admin-section" id="admin-tickets-section"><div class="admin-section__heading"><div><h2 class="gallery-section__title">Tickets</h2><p class="admin-description">Manage admission and prices. Existing orders keep their original prices.</p></div><button class="admin-button admin-button_primary" id="admin-new-ticket" type="button">+ New ticket</button></div><div class="admin-toolbar"><label for="admin-ticket-sort">Sort by</label><select class="form__input" id="admin-ticket-sort"><option value="newest">Newest first</option><option value="name">Name</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option></select></div>
+<div id="admin-ticket-prices"></div>
+<div class="admin-editor" id="admin-ticket-editor" hidden><h3 id="ticket-editor-title">New ticket</h3>
+<form class="form admin-form" id="admin-ticket-form">
+<div class="form__field"><label for="ticket-name">Name</label><input class="form__input" id="ticket-name" name="name" required maxlength="255"></div>
+<div class="form__field"><label for="ticket-alias">Ticket code</label><input class="form__input" id="ticket-alias" name="alias" required pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="100"></div>
+<div class="form__field"><label for="ticket-editor-price">Price ($)</label><input class="form__input" id="ticket-editor-price" name="price" type="number" min="0" max="99999999.99" step="0.01" required></div>
+<div class="form__field"><label for="ticket-audience">Visitor category</label><select class="form__input" id="ticket-audience" name="audience"><option value="adult">Adult / accompanying visitor</option><option value="child">Child under 12 — accompaniment required</option></select></div>
+<div class="form__field admin-field-wide"><label for="ticket-short-description">Short description</label><textarea class="form__input" id="ticket-short-description" name="short_description" maxlength="1000" rows="2"></textarea></div>
+<div class="form__field admin-field-wide"><label for="ticket-description">Description</label><textarea class="form__input" id="ticket-description" name="description" maxlength="10000" rows="3"></textarea></div>
+<label class="admin-availability admin-field-wide"><input type="checkbox" name="available" checked> Available for purchase</label>
+<div class="admin-editor__actions admin-field-wide"><button class="admin-button admin-button_primary" type="submit">Save ticket</button><button class="admin-button" type="button" id="ticket-editor-reset">Cancel</button></div><p class="form__status admin-field-wide" role="status"></p>
+</form></div></section>
+<section class="account-section admin-section" id="admin-users-section"><div class="admin-section__heading"><div><h2 class="gallery-section__title">Users</h2><p class="admin-description">Manage names and access. Email addresses are read-only.</p></div></div><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Actions</th></tr></thead><tbody id="admin-users"></tbody></table></div></section>
+<section class="account-section admin-section" id="admin-reviews-section"><div class="admin-section__heading"><div><h2 class="gallery-section__title">Reviews</h2><p class="admin-description">Read feedback and update its status.</p></div></div><div id="admin-feedback" class="feedback-history"></div></section>
+</main>
+        </div>
+        <footer class="account-footer">
+            <p>© Collectiv Gallery</p>
+            <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+        </footer>
+    </body>
+</html>

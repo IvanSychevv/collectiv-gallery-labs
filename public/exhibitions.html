@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Collectiv Gallery — contemporary art, exhibitions and artist conversations in Brooklyn."
+        />
+        <title>On View — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+    <script src="js/ticket-prices.js?v=20261111-shop" defer></script>
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+        <script src="js/artwork-preview.js?v=20261111-static" defer></script>
+    </head>
+    <body class="page page_inner">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html" aria-current="page">
+                            On View
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">Contacts</a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main catalog" id="main" tabindex="-1">
+                <section class="page-intro">
+                    <h1 class="page-intro__title">On View</h1>
+                    <p class="page-intro__description">
+                        A snapshot of our dynamic, genre-defying collection that pushes boundaries
+                        and sparks new conversations.
+                    </p>
+                </section>
+
+                <!-- Каталог разделён на категории. id позволяет открыть нужную категорию по ссылке с #. -->
+                <section class="catalog-section" id="painting" aria-labelledby="painting-title">
+                    <h2 class="catalog-section__title" id="painting-title">
+                        Painting &amp; Drawing
+                    </h2>
+                    <!-- --columns задаёт пропорции колонок этого ряда на компьютере. На планшете и телефоне их меняет responsive.css. -->
+                    <div class="catalog-row" style="--columns: 944fr 946fr">
+                        <!-- Карточка работы: изображение, название, автор, цена и год. id используется в ссылках со страницы Artists. -->
+                        <article class="catalog-card" id="work-fractured-light">
+                                <img class="catalog-card__image" src="images/catalog-fractured-light.jpg" alt="Fractured Light — Nova Pierce" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Fractured Light</h3><p class="catalog-card__artist">Nova Pierce</p></div><p class="catalog-card__meta"><span>$1,400.00</span><span>2024</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-synaptic-pulse">
+                                <img class="catalog-card__image" src="images/catalog-synaptic-pulse.jpg" alt="Synaptic Pulse — Orion Fisk" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Synaptic Pulse</h3><p class="catalog-card__artist">Orion Fisk</p></div><p class="catalog-card__meta"><span>$8,200.00</span><span>2016</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 617fr 616fr 617fr">
+                        <article class="catalog-card" id="work-shifting-skies">
+                                <img class="catalog-card__image" src="images/catalog-shifting-skies.jpg" alt="Shifting Skies — Aiden Cross" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Shifting Skies</h3><p class="catalog-card__artist">Aiden Cross</p></div><p class="catalog-card__meta"><span>$5,700.00</span><span>2017</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-invisible-layers">
+                                <img class="catalog-card__image" src="images/catalog-invisible-layers.jpg" alt="Invisible Layers — Mira Blackwell" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Invisible Layers</h3><p class="catalog-card__artist">Mira Blackwell</p></div><p class="catalog-card__meta"><span>$2,600.00</span><span>2025</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-gardener">
+                                <img class="catalog-card__image" src="images/catalog-gardener.jpg" alt="Gardener — Skylar Faye" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Gardener</h3><p class="catalog-card__artist">Skylar Faye</p></div><p class="catalog-card__meta"><span>$4,800.00</span><span>2019</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 945fr 945fr">
+                        <article class="catalog-card" id="work-labyrinth-of-silence">
+                                <img class="catalog-card__image" src="images/catalog-labyrinth-of-silence.jpg" alt="Labyrinth of Silence — Calla Grey" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Labyrinth of Silence</h3><p class="catalog-card__artist">Calla Grey</p></div><p class="catalog-card__meta"><span>$820.00</span><span>2011</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-silent-paradox">
+                                <img class="catalog-card__image" src="images/catalog-silent-paradox.jpg" alt="Silent Paradox — Roman Knight" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Silent Paradox</h3><p class="catalog-card__artist">Roman Knight</p></div><p class="catalog-card__meta"><span>$1,200.00</span><span>2022</span></p></div>
+                            </article>
+                    </div>
+                </section>
+                <section
+                    class="catalog-section"
+                    id="photography"
+                    aria-labelledby="photography-title"
+                >
+                    <h2 class="catalog-section__title" id="photography-title">Photography</h2>
+                    <div class="catalog-row" style="--columns: 617fr 616fr 617fr">
+                        <article class="catalog-card" id="work-gym-floor">
+                                <img class="catalog-card__image" src="images/catalog-gym-floor.jpg" alt="Gym Floor — Sienna Mori" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Gym Floor</h3><p class="catalog-card__artist">Sienna Mori</p></div><p class="catalog-card__meta"><span>$5,200.00</span><span>2024</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-urban-mirage">
+                                <img class="catalog-card__image" src="images/catalog-urban-mirage.jpg" alt="Urban Mirage — Elijah Ruiz" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Urban Mirage</h3><p class="catalog-card__artist">Elijah Ruiz</p></div><p class="catalog-card__meta"><span>$950.00</span><span>2019</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-big-biscuit">
+                                <img class="catalog-card__image" src="images/catalog-big-biscuit.jpg" alt="Big Biscuit — Cassia Storm" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Big Biscuit</h3><p class="catalog-card__artist">Cassia Storm</p></div><p class="catalog-card__meta"><span>$1,900.00</span><span>2025</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 945fr 945fr">
+                        <article class="catalog-card" id="work-cracks-in-the-fabric">
+                                <img class="catalog-card__image" src="images/catalog-cracks-in-the-fabric.jpg" alt="Cracks in the Fabric — Nova Stroud" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Cracks in the Fabric</h3><p class="catalog-card__artist">Nova Stroud</p></div><p class="catalog-card__meta"><span>$2,700.00</span><span>2024</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-back-ink">
+                                <img class="catalog-card__image" src="images/catalog-back-ink.jpg" alt="Back Ink — Allegra Holt" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Back Ink</h3><p class="catalog-card__artist">Allegra Holt</p></div><p class="catalog-card__meta"><span>$3,100.00</span><span>2012</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 617fr 616fr 617fr">
+                        <article class="catalog-card" id="work-beneath-the-surface">
+                                <img class="catalog-card__image" src="images/catalog-beneath-the-surface.jpg" alt="Beneath the Surface — Asher Cole" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Beneath the Surface</h3><p class="catalog-card__artist">Asher Cole</p></div><p class="catalog-card__meta"><span>$9,200.00</span><span>2015</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-embrace">
+                                <img class="catalog-card__image" src="images/catalog-embrace.jpg" alt="Embrace — Lyla Avery" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Embrace</h3><p class="catalog-card__artist">Lyla Avery</p></div><p class="catalog-card__meta"><span>$840.00</span><span>2021</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-the-quiet-riot">
+                                <img class="catalog-card__image" src="images/catalog-the-quiet-riot.jpg" alt="The Quiet Riot — Leo Carter" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">The Quiet Riot</h3><p class="catalog-card__artist">Leo Carter</p></div><p class="catalog-card__meta"><span>$4,500.00</span><span>2008</span></p></div>
+                            </article>
+                    </div>
+                </section>
+                <section class="catalog-section" id="sculpture" aria-labelledby="sculpture-title">
+                    <h2 class="catalog-section__title" id="sculpture-title">Sculpture</h2>
+                    <div class="catalog-row" style="--columns: 1340fr 550fr">
+                        <article class="catalog-card" id="work-tension">
+                                <img class="catalog-card__image" src="images/catalog-tension.jpg" alt="Tension — Roman Ashford" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Tension</h3><p class="catalog-card__artist">Roman Ashford</p></div><p class="catalog-card__meta"><span>$2,300.00</span><span>2016</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-absence-presence">
+                                <img class="catalog-card__image" src="images/catalog-absence-presence.jpg" alt="Absence, Presence — Simone Lee" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Absence, Presence</h3><p class="catalog-card__artist">Simone Lee</p></div><p class="catalog-card__meta"><span>$4,600.00</span><span>2023</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 617fr 616fr 617fr">
+                        <article class="catalog-card" id="work-turbulent-flow">
+                                <img class="catalog-card__image" src="images/catalog-turbulent-flow.jpg" alt="Turbulent Flow — Kellen Vargas" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Turbulent Flow</h3><p class="catalog-card__artist">Kellen Vargas</p></div><p class="catalog-card__meta"><span>$9,200.00</span><span>2025</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-awake">
+                                <img class="catalog-card__image" src="images/catalog-awake.jpg" alt="Awake — Finn Larson" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Awake</h3><p class="catalog-card__artist">Finn Larson</p></div><p class="catalog-card__meta"><span>$10,300.00</span><span>2014</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-electric-bloom">
+                                <img class="catalog-card__image" src="images/catalog-electric-bloom.jpg" alt="Electric Bloom — Zane Wilder" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Electric Bloom</h3><p class="catalog-card__artist">Zane Wilder</p></div><p class="catalog-card__meta"><span>$12,900.00</span><span>2021</span></p></div>
+                            </article>
+                    </div>
+                    <div class="catalog-row" style="--columns: 710fr 1180fr">
+                        <article class="catalog-card" id="work-disrupted-eden">
+                                <img class="catalog-card__image" src="images/catalog-disrupted-eden.jpg" alt="Disrupted Eden — Sage Andrew" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Disrupted Eden</h3><p class="catalog-card__artist">Sage Andrew</p></div><p class="catalog-card__meta"><span>$4,800.00</span><span>2022</span></p></div>
+                            </article>
+                        <article class="catalog-card" id="work-convergence-of-time">
+                                <img class="catalog-card__image" src="images/catalog-convergence-of-time.jpg" alt="Convergence of Time — Zia Ward" loading="lazy" />
+                                <div class="catalog-card__details"><div><h3 class="catalog-card__title">Convergence of Time</h3><p class="catalog-card__artist">Zia Ward</p></div><p class="catalog-card__meta"><span>$10,800.00</span><span>2018</span></p></div>
+                            </article>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <!-- Общий подвал: контакты галереи, часы работы, социальные ссылки и логотипы. -->
+        <footer class="footer">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h2 class="footer__title">Collectiv Gallery</h2>
+                    <address class="footer__text">
+                        <span>147 Candyland Lane,</span>
+                        <span>Brooklyn, NY</span>
+                        <span>11211</span>
+                    </address>
+                    <div class="footer__contact">
+                        <a href="tel:+16465554567">(646) 555-4567</a>
+                        <a href="mailto:hello@figma.com">hello@figma.com</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Hours:</h2>
+                    <p class="footer__text">Monday: Closed</p>
+                    <p class="footer__text">
+                        Tuesday – Friday:
+                        <br />
+                        11:00 AM – 7:00 PM
+                    </p>
+                    <p class="footer__text">
+                        Saturday – Sunday:
+                        <br />
+                        10:00 AM – 8:00 PM
+                    </p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Admission:</h2>
+                    <p class="footer__text" data-admission-price="general">General: $15</p>
+                    <p class="footer__text" data-admission-price="concession">Students &amp; Seniors: $10</p>
+                    <p class="footer__text" data-admission-price="child">Children under 12: Free</p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Membership</h2>
+                    <p class="footer__text">
+                        Saturday and Sunday mornings from 9:30 to 10:30 a.m., select galleries are
+                        open to members and their guests only.
+                    </p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <ul class="footer__socials">
+                    <li><a href="https://x.com/figma">Twitter</a></li>
+                    <li><a href="https://www.instagram.com/figma/">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/figmadesign/">Facebook</a></li>
+                </ul>
+                <div class="footer__legal">
+                    <p>©All Rights Reserved</p>
+                    <a href="contacts.html#privacy">Accessibility</a>
+                    <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+                </div>
+            </div>
+            <div class="footer__branding" aria-hidden="true">
+                <div class="footer__circle">
+                    <img src="images/collectiv-white.svg" alt="" width="225" height="56" />
+                </div>
+                <div class="footer__square">
+                    <img src="images/collectiv-arrow.svg" alt="" width="38" height="23" />
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

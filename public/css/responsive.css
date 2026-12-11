@@ -1,0 +1,593 @@
+/* Планшеты: от 768 до 1199px. Меню остаётся слева, карточки перестраиваются в две колонки. */
+@media (min-width: 768px) and (max-width: 1199px) {
+    :root {
+        --sidebar-width: clamp(160px, 20vw, 220px);
+    }
+
+    .header__events {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px 24px 24px 0;
+    }
+
+    .header__events-list {
+        grid-column: auto;
+    }
+
+    .main {
+        padding-right: 24px;
+    }
+
+    .hero,
+    .page-intro,
+    .catalog .page-intro,
+    .about-hero {
+        padding: 40px 0 60px;
+    }
+
+    .hero__title,
+    .page-intro__title {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    /* clamp задаёт плавный размер между нижней и верхней границей; vw зависит от ширины окна. */
+    .hero__description,
+    .page-intro__description {
+        font-size: clamp(30px, 3.1vw, 36px);
+    }
+
+    .hero__image,
+    .about-hero > img {
+        margin-top: 40px;
+    }
+
+    .gallery-section__list,
+    .artists__list,
+    .leadership__grid,
+    .calendar__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+    }
+
+    .gallery-section__header,
+    .about-page__heading {
+        margin-bottom: 40px;
+    }
+
+    .contact,
+    .form-section,
+    .community__grid,
+    .about-visit__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .page_home .about {
+        gap: 24px;
+        padding: 40px 0 60px;
+    }
+
+    .about-visit__grid > img {
+        max-height: 600px;
+        object-fit: cover;
+    }
+
+    .leadership__card:nth-child(-n + 3) .leadership__name {
+        margin-top: 20px;
+    }
+
+    .footer {
+        margin-right: 24px;
+    }
+
+    .footer__info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+        padding: 40px 0 60px;
+    }
+
+    .footer__contact {
+        margin-top: 32px;
+    }
+
+    .footer__bottom {
+        padding-bottom: 60px;
+    }
+
+    .footer__branding {
+        gap: 24px;
+        padding: 40px 0;
+    }
+}
+
+/* Общие изменения до 1200px: упрощаем каталог, увеличиваем мелкие подписи и сохраняем прокрутку таблиц внутри контейнера. */
+@media (max-width: 1199px) {
+    .catalog-section,
+    .catalog-section#painting {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+        padding: 40px 0 80px;
+    }
+
+    .catalog-section__title {
+        grid-column: 1 / -1;
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    /* display: contents убирает собственную коробку ряда: карточки участвуют в общей сетке категории. */
+    .catalog-row {
+        display: contents;
+    }
+
+    .catalog-card__details > div,
+    .artist-card__content,
+    .contact > *,
+    .form-section > *,
+    .community__grid > * {
+        min-width: 0;
+    }
+
+    .catalog-card__title,
+    .artist-card__name,
+    .form__status,
+    .contact__address {
+        overflow-wrap: anywhere;
+    }
+
+    .catalog-card__meta,
+    .artist-card__discipline,
+    .event-card__type,
+    .header__event a,
+    .header__events-title,
+    .contact__note,
+    .form-section__note,
+    .form__hint,
+    .form__error,
+    .form__check,
+    .hours-table thead,
+    .schedule__table thead th,
+    .footer__title,
+    .footer__text,
+    .footer__contact,
+    .footer__bottom,
+    .about-visit__block h3 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    /* Шрифт 16px удобен для ввода и помогает избежать автоматического увеличения поля на iPhone. */
+    .form__input {
+        font-size: 16px;
+    }
+
+    .schedule__scroll {
+        max-width: 100%;
+        overscroll-behavior-inline: contain;
+    }
+
+    .schedule__table {
+        min-width: 560px;
+    }
+
+    .calendar {
+        margin-top: 60px;
+        padding: 40px 0 60px;
+    }
+}
+
+/* Телефоны: меньше 768px. Убираем боковую колонку, включаем бургер-меню и оставляем одну колонку карточек. */
+@media (max-width: 767px) {
+    :root {
+        --sidebar-width: 0px;
+    }
+
+    /* Пока мобильное меню открыто, фон страницы не прокручивается. Класс добавляет script.js. */
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    .header,
+    .page_inner .header {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 64px;
+        align-items: center;
+        min-height: 64px;
+        height: auto;
+    }
+
+    .header__logo {
+        position: static;
+        width: 61px;
+        margin-left: 20px;
+        padding: 0;
+    }
+
+    .header__logo img {
+        width: 61px;
+    }
+
+    .header__burger {
+        grid-column: 2;
+        grid-row: 1;
+        position: relative;
+        z-index: 50;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        margin: 10px;
+        padding: 10px;
+        border: 0;
+        background: #fff;
+    }
+
+    .header__burger_ready {
+        display: flex;
+    }
+
+    .header__burger-line {
+        width: 24px;
+        height: 2px;
+        background: var(--color-text);
+        transition:
+            transform 160ms ease,
+            opacity 160ms ease;
+    }
+
+    .header__burger[aria-expanded="true"] .header__burger-line:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .header__burger[aria-expanded="true"] .header__burger-line:nth-child(2) {
+        opacity: 0;
+    }
+
+    .header__burger[aria-expanded="true"] .header__burger-line:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .header__events {
+        display: block;
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
+        padding: 24px 20px;
+    }
+
+    .header__events-title {
+        margin-bottom: 16px;
+    }
+
+    .header__events-list {
+        grid-column: auto;
+        grid-auto-flow: column;
+        grid-template-columns: none;
+        grid-auto-columns: min(240px, 78vw);
+        gap: 24px;
+        overflow-x: auto;
+        padding-bottom: 12px;
+        scroll-snap-type: x proximity;
+    }
+
+    .header__event {
+        scroll-snap-align: start;
+        letter-spacing: -0.02em;
+    }
+
+    .header__event a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-top: 0;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .sidebar {
+        position: static;
+        width: auto;
+        padding: 20px;
+        background: #fff;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    /* Скрываем меню только после запуска JS. Без JS ссылки остаются видимыми. */
+    .sidebar_ready {
+        display: none;
+    }
+
+    /* Раскрытое меню закреплено под шапкой и прокручивается, если не помещается по высоте. */
+    .sidebar_open {
+        display: block;
+        position: fixed;
+        z-index: 40;
+        inset: 64px 0 auto;
+        max-height: calc(100vh - 64px);
+        max-height: calc(100dvh - 64px);
+        overflow-y: auto;
+        box-shadow: 0 12px 24px #00000012;
+    }
+
+    .sidebar__list {
+        gap: 8px;
+    }
+
+    .sidebar__link,
+    .sidebar__ticket {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    .sidebar__ticket {
+        margin-top: 16px;
+    }
+
+    .main {
+        padding: 0 20px;
+    }
+
+    .hero,
+    .page-intro,
+    .catalog .page-intro,
+    .about-hero {
+        padding: 32px 0 48px;
+    }
+
+    .hero__title,
+    .page-intro__title {
+        margin-bottom: 20px;
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero__description,
+    .page-intro__description {
+        font-size: clamp(26px, 6vw, 32px);
+        line-height: 1.25;
+        letter-spacing: -0.02em;
+    }
+
+    .hero__image,
+    .about-hero > img {
+        margin-top: 32px;
+    }
+
+    .gallery-section,
+    .artists,
+    .about-mission,
+    .about-visit,
+    .leadership,
+    .visit,
+    .contact,
+    .form-section,
+    .community {
+        padding: 40px 0;
+    }
+
+    .gallery-section__header {
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .gallery-section__title,
+    .catalog-section__title,
+    .calendar__title,
+    .about__title,
+    .about-page__heading,
+    .contact__title,
+    .visit__title,
+    .schedule__title,
+    .community__title {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .gallery-section__header .text-link {
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 14px;
+    }
+
+    .gallery-section__list,
+    .gallery-section__list_two,
+    .artists__list,
+    .catalog-section,
+    .catalog-section#painting,
+    .leadership__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .catalog-section,
+    .catalog-section#painting {
+        padding: 40px 0 60px;
+    }
+
+    .catalog-card__details {
+        gap: 12px;
+        margin-top: 16px;
+    }
+
+    .catalog-card__title {
+        font-size: 21px;
+        line-height: 1.2;
+    }
+
+    .art-card__title {
+        margin-top: 20px;
+        font-size: 21px;
+        line-height: 1.2;
+    }
+
+    .artist-card__name {
+        font-size: 26px;
+    }
+
+    .calendar__title,
+    .about-page__heading {
+        margin-bottom: 28px;
+    }
+
+    .calendar__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 20px;
+    }
+
+    .calendar__list + .calendar__title {
+        margin-top: 48px;
+    }
+
+    .page_home .about,
+    .contact,
+    .form-section,
+    .community__grid,
+    .about-visit__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .page_home .about {
+        padding: 40px 0 60px;
+    }
+
+    .page_home .about__image {
+        max-height: 480px;
+        object-position: center;
+    }
+
+    .about-visit__info {
+        gap: 32px 20px;
+    }
+
+    .leadership__card:nth-child(-n + 3) .leadership__name {
+        margin-top: 20px;
+    }
+
+    .form-section__title {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .community__grid {
+        margin-top: 32px;
+    }
+
+    .community__panel + .community__panel {
+        border-top: 1px solid var(--color-border);
+        padding-top: 32px;
+    }
+
+    .contact-map {
+        height: 300px;
+    }
+
+    /* Крупная область нажатия удобнее для пальца; подпись checkbox также кликабельна. */
+    .form__check {
+        min-height: 44px;
+        align-items: center;
+    }
+
+    .form__check input {
+        width: 22px;
+        height: 22px;
+        flex-basis: 22px;
+    }
+
+    .form__input {
+        min-height: 48px;
+    }
+
+    .schedule {
+        margin-top: 20px;
+        padding: 40px 0;
+    }
+
+    .footer {
+        margin: 0 20px;
+    }
+
+    .footer__info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 20px;
+        padding: 40px 0;
+    }
+
+    .footer__contact {
+        margin-top: 24px;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding-bottom: 40px;
+    }
+
+    .footer__socials,
+    .footer__legal {
+        gap: 12px 16px;
+    }
+
+    .footer__socials a,
+    .footer__legal a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .footer__branding {
+        gap: 20px;
+        padding: 40px 0;
+    }
+}
+
+/* Узкие телефоны: до 479px. События и сведения в подвале также идут в одну колонку. */
+@media (max-width: 479px) {
+    .calendar__list,
+    .footer__info {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .calendar__list {
+        gap: 28px;
+    }
+
+    .event-card {
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .event-card__type {
+        margin-top: 12px;
+    }
+}
+
+/* Короткие окна в альбомной ориентации: поднимаем меню и разрешаем его внутреннюю прокрутку. */
+@media (min-width: 768px) and (max-height: 600px) {
+    .sidebar {
+        top: 110px;
+        max-height: calc(100vh - 126px);
+        max-height: calc(100dvh - 126px);
+        overflow-y: auto;
+        padding-bottom: 8px;
+    }
+
+    .sidebar__ticket {
+        margin-top: 24px;
+    }
+}

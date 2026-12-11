@@ -1,0 +1,131 @@
+/* Общие переменные сайта. Например, изменение --color-accent меняет основной синий цвет. */
+:root {
+    --color-background: #fff;
+    --color-text: #000;
+    --color-secondary: #666;
+    --color-accent: #193af6;
+    --color-border: #dedede;
+    --font-main: "Rethink Sans Local", "Rethink Sans", Arial, sans-serif;
+    --font-serif: "Spectral Local", "Spectral", Georgia, serif;
+    --sidebar-width: 295px;
+}
+
+/* border-box включает padding и border в заданную ширину элемента. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+}
+
+/* Основной шрифт: 16px — размер текста, 1.4 — множитель межстрочного интервала. var() берёт значение переменной. */
+body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+    font: 16px/1.4 var(--font-main);
+}
+
+/* Сбрасываем стандартные отступы браузера, чтобы задавать расстояния самостоятельно. */
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 400;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Изображения не выходят за ширину контейнера и сохраняют пропорции. */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+address {
+    font-style: normal;
+}
+
+/* По настройке проекта обводки фокуса отключены для всех элементов. */
+:focus,
+:focus-visible {
+    outline: none;
+}
+
+::selection {
+    background: var(--color-accent);
+    color: white;
+}
+
+/* Текст скрыт визуально, но остаётся доступным программам чтения с экрана. */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Ссылка для клавиатуры: позволяет сразу перейти к main, пропустив меню. */
+.skip-link {
+    position: absolute;
+    top: 10px;
+    left: 16px;
+    z-index: 10;
+    padding: 10px 16px;
+    background: var(--color-accent);
+    color: white;
+    transform: translateY(-160%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+/* A consistent Cyrillic typeface for entered text and saved reviews. */
+input, textarea, select,
+.review-card__message,
+#admin-feedback article > p {
+    font-family: Arial, Helvetica, sans-serif;
+}

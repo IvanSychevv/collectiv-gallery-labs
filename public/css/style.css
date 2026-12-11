@@ -1,0 +1,1385 @@
+/* Оформление блоков для компьютера. Адаптивные изменения вынесены в responsive.css. */
+.header {
+    display: grid;
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+}
+
+.header__logo {
+    position: fixed;
+    z-index: 5;
+    top: 16px;
+    left: 16px;
+    padding: 0;
+    width: 61px;
+    line-height: 1;
+}
+
+.header__events {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 34px 20px 25px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header__events-title {
+    font-size: 15px;
+}
+
+.header__events-list {
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.header__event {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.header__event time {
+    font: italic 17px/1.2 var(--font-serif);
+}
+
+.header__event a {
+    color: var(--color-accent);
+    font-size: 14px;
+}
+
+.header__burger {
+    display: none;
+}
+
+/* Две колонки страницы: боковое меню и основное содержимое. minmax(0, 1fr) позволяет контенту сжиматься. */
+.layout {
+    display: grid;
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+}
+
+.main {
+    grid-column: 2;
+    min-width: 0;
+    padding-right: 20px;
+}
+
+/* position: fixed удерживает меню на месте при прокрутке настольной страницы. */
+.sidebar {
+    position: fixed;
+    z-index: 4;
+    top: 195px;
+    left: 16px;
+    width: calc(var(--sidebar-width) - 32px);
+    padding: 0;
+}
+
+.sidebar__list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.sidebar__list li {
+    line-height: 18px;
+}
+
+.sidebar__link {
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.sidebar__link[aria-current="page"] {
+    color: var(--color-text);
+}
+
+.sidebar__ticket {
+    display: inline-block;
+    margin-top: 60px;
+    color: var(--color-accent);
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.text-link {
+    color: var(--color-accent);
+    font-size: 15px;
+}
+
+/* Первый экран. padding — внутренние отступы, margin — расстояние до соседних элементов. */
+.hero {
+    padding: 60px 0 120px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero__title,
+.page-intro__title {
+    font-size: 37px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+}
+
+.hero__description,
+.page-intro__description {
+    font: 40px/1.2 var(--font-serif);
+    letter-spacing: 0;
+    max-width: 1100px;
+}
+
+.hero__image {
+    width: 100%;
+    aspect-ratio: 1.38;
+    object-fit: cover;
+    margin-top: 65px;
+}
+
+.page-intro {
+    padding: 55px 0 70px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.gallery-section {
+    padding: 60px 0 0;
+}
+
+.gallery-section__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+.gallery-section__title,
+.schedule__title,
+.about__title {
+    font-size: 30px;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+
+.gallery-section__count {
+    font-size: 13px;
+    color: var(--color-secondary);
+}
+
+/* repeat(3, ...) создаёт три равные колонки, gap задаёт расстояние между ними. */
+.gallery-section__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.gallery-section__list_two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gallery-section__item {
+    min-width: 0;
+}
+
+/* Flexbox располагает изображение и подписи карточки сверху вниз. */
+.art-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.art-card__image {
+    width: 100%;
+    aspect-ratio: 1.36;
+    object-fit: cover;
+    border-radius: 2px;
+    background: #f2f2f2;
+    transition: opacity 160ms ease;
+}
+
+.art-card__link:hover .art-card__image {
+    opacity: 0.87;
+}
+
+.art-card__title {
+    margin-top: 18px;
+    font: italic 500 18px/1.2 var(--font-serif);
+    letter-spacing: -0.04em;
+}
+
+.art-card__artist {
+    margin-top: 4px;
+    font-size: 17px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.art-card__meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: var(--color-secondary);
+}
+
+.gallery-section__list_two .gallery-section__item:first-child .art-card__image {
+    aspect-ratio: 0.82;
+}
+
+.gallery-section__list_two .gallery-section__item:last-child .art-card__image {
+    aspect-ratio: 1.25;
+}
+
+.category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.category-nav__link {
+    color: var(--color-accent);
+}
+
+.category-nav__link span {
+    font-size: 11px;
+    vertical-align: super;
+    margin-left: 5px;
+}
+
+.schedule {
+    padding: 60px 0 80px;
+    margin-top: 50px;
+    border-top: 1px solid var(--color-border);
+}
+
+.section-description {
+    max-width: 620px;
+    margin: 18px 0 30px;
+    color: var(--color-secondary);
+}
+
+.schedule__scroll {
+    overflow-x: auto;
+}
+
+.schedule__table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 15px;
+}
+
+.schedule__table th,
+.schedule__table td {
+    padding: 20px 16px 20px 0;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+}
+
+.schedule__table thead th {
+    font-size: 12px;
+    color: var(--color-secondary);
+    font-weight: 400;
+}
+
+.schedule__table tbody th {
+    font-weight: 400;
+}
+
+.schedule__table time {
+    font: italic 17px/1.3 var(--font-serif);
+    white-space: nowrap;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 60px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.about__image {
+    width: 100%;
+    aspect-ratio: 0.8;
+    object-fit: cover;
+}
+
+.about__title {
+    margin-bottom: 25px;
+}
+
+.about__description {
+    margin-bottom: 30px;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+/* Подвал выровнен по основной колонке страницы. */
+.footer {
+    margin-left: var(--sidebar-width);
+    margin-right: 20px;
+}
+
+.footer__info {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 60px 0 80px;
+    border-top: 1px solid var(--color-border);
+}
+
+.footer__title {
+    margin-bottom: 0;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.footer__text {
+    margin-bottom: 0;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.footer__info .text-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 0 150px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.footer__socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer__branding {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    padding: 80px 10px;
+    border-top: 1px solid var(--color-border);
+}
+
+.footer__circle,
+.footer__square {
+    border: 1px solid var(--color-border);
+    background: white;
+}
+
+.footer__circle {
+    border-radius: 50%;
+    background: var(--color-accent);
+}
+
+.footer__square {
+    background: #f0f0ed;
+    font:
+        clamp(40px, 17vw, 240px)/1 Georgia,
+        serif;
+    position: relative;
+}
+
+.footer__square span {
+    font: 40px/1 var(--font-main);
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Художники: Grid распределяет карточки по колонкам, Flexbox выравнивает содержимое каждой карточки. */
+.artists {
+    padding: 55px 0 65px;
+}
+
+.artists__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px 26px;
+}
+
+.artist-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.artist-card__image {
+    width: 100%;
+    aspect-ratio: 1.25;
+    object-fit: cover;
+}
+
+.artist-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+}
+
+.artist-card__discipline {
+    color: var(--color-secondary);
+    font-size: 12px;
+    margin: 20px 0 8px;
+}
+
+.artist-card__name {
+    font-size: 28px;
+    letter-spacing: -0.03em;
+}
+
+.artist-card__bio {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 14px 0 20px;
+    max-width: 400px;
+}
+
+.artist-card__content .text-link {
+    margin-top: auto;
+}
+
+.visit {
+    padding: 50px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.visit__title {
+    font-size: 30px;
+    letter-spacing: -0.03em;
+    margin-bottom: 22px;
+}
+
+.visit p {
+    margin-bottom: 20px;
+}
+
+.visit__steps {
+    list-style: decimal;
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.contact__title {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.contact__address {
+    line-height: 1.7;
+}
+
+.contact__note {
+    font-size: 12px;
+    color: var(--color-secondary);
+    max-width: 330px;
+    margin-top: 22px;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.hours-table caption {
+    text-align: left;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hours-table td,
+.hours-table th {
+    font-weight: 400;
+    border-bottom: 1px solid var(--color-border);
+    padding: 12px 6px 12px 0;
+}
+
+.hours-table thead {
+    color: var(--color-secondary);
+    font-size: 12px;
+}
+
+.contact-map {
+    display: block;
+    border: 1px solid var(--color-border);
+    width: 100%;
+    height: 450px;
+    background: #f4f4f1;
+}
+
+.contact__map-link {
+    display: inline-block;
+    margin: 14px 0 40px;
+}
+
+.form-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 60px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.form-section__title {
+    font-size: 37px;
+    letter-spacing: -0.04em;
+    margin-bottom: 22px;
+}
+
+.form-section__intro p {
+    max-width: 370px;
+}
+
+.form-section__note {
+    margin-top: 30px;
+    font-size: 13px;
+    color: var(--color-secondary);
+}
+
+/* Общие стили всех форм: поля расположены вертикально с одинаковыми промежутками. */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+.form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form__label {
+    font-size: 14px;
+}
+
+.form__label span {
+    color: var(--color-accent);
+}
+
+.form__input {
+    border: 1px solid #999;
+    background: #fff;
+    color: var(--color-text);
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    border-radius: 0;
+}
+
+.form__input:hover {
+    border-color: var(--color-text);
+}
+
+.form__input_textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* JavaScript ставит aria-invalid="true", если подтверждение пароля не совпадает. */
+.form__input[aria-invalid="true"] {
+    border-color: #ae2020;
+}
+
+.form__check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.form__check input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    margin: 0;
+    accent-color: var(--color-accent);
+}
+
+.form__check a {
+    font-size: inherit;
+}
+
+.form__hint {
+    font-size: 12px;
+    color: var(--color-secondary);
+    margin-top: -14px;
+}
+
+.form__error {
+    color: #ae2020;
+    font-size: 13px;
+}
+
+.form__error:empty,
+.form__status:empty {
+    display: none;
+}
+
+.form__status {
+    font-size: 14px;
+    padding: 15px;
+    background: #f1f3ff;
+    border-left: 2px solid var(--color-accent);
+}
+
+/* Блок button и его состояния: обычное, hover, active, disabled и loading. Фокус задан в global.css. */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 24px;
+    min-height: 48px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    transition:
+        background 160ms ease,
+        transform 160ms ease;
+}
+
+.button_primary {
+    background: var(--color-accent);
+    color: white;
+}
+
+.button:hover {
+    background: #1c2f9e;
+}
+
+.button:active {
+    transform: scale(0.98);
+    background: #142376;
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Индикатор виден только при классе button_loading, который временно добавляет JavaScript. */
+.button__spinner {
+    display: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #ffffff66;
+    border-top-color: #fff;
+    border-radius: 50%;
+}
+
+.button_loading .button__spinner {
+    display: block;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.community {
+    border-top: 1px solid var(--color-border);
+    padding: 60px 0;
+}
+
+.community__title {
+    font-size: 30px;
+    letter-spacing: -0.03em;
+}
+
+.community__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.community__panel {
+    min-width: 0;
+}
+
+.community__heading {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.legal {
+    padding: 40px 0 60px;
+    border-top: 1px solid var(--color-border);
+    max-width: 800px;
+}
+
+.legal__title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.legal__subtitle {
+    font-size: 20px;
+    margin: 30px 0 15px;
+}
+
+.legal p {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-secondary);
+}
+
+/* Учитываем системную настройку уменьшения движения: отключаем анимацию и плавную прокрутку. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Календарь событий на главной: сетка карточек текущего и следующего месяца. */
+.calendar {
+    margin-top: 80px;
+    padding: 60px 0 80px;
+    border-top: 1px solid var(--color-border);
+}
+
+.calendar__title {
+    margin-bottom: 60px;
+    font-size: 30px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    font-weight: 500;
+}
+
+.calendar__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 60px 20px;
+}
+
+.calendar__list + .calendar__title {
+    margin-top: 80px;
+}
+
+.event-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.event-card__title {
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.event-card__date {
+    margin-top: 4px;
+    font: italic 17px/1.2 var(--font-serif);
+}
+
+.event-card__type {
+    margin-top: 24px;
+    color: var(--color-accent);
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--color-secondary);
+}
+
+.footer__circle img {
+    width: min(52%, 225px);
+    height: auto;
+}
+
+.footer__square img {
+    width: 38px;
+    height: auto;
+}
+
+.footer__extra {
+    padding: 0 0 24px;
+}
+
+.page_inner .header {
+    height: 0;
+}
+
+.hero__image {
+    aspect-ratio: 965 / 698;
+}
+
+.gallery-section__list_two .gallery-section__item:first-child .art-card__image {
+    aspect-ratio: 472 / 568;
+}
+
+.gallery-section__list_two .gallery-section__item:last-child .art-card__image {
+    aspect-ratio: 472 / 387;
+}
+
+.gallery-about {
+    padding: 60px 0 100px;
+}
+
+.gallery-about__image {
+    width: 100%;
+    height: auto;
+}
+
+.gallery-about__content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    padding-top: 60px;
+}
+
+.gallery-about__title {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.gallery-about__content p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.gallery-about__content .text-link {
+    grid-column: 2;
+}
+
+/* Каталог On View. Пропорции рядов на компьютере берутся из переменной --columns в HTML. */
+.catalog .page-intro {
+    padding: 60px 0 59px;
+}
+
+.catalog .page-intro__title {
+    margin-bottom: 16px;
+}
+
+.catalog-section {
+    padding: 60px 0 180px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.catalog-section#painting {
+    padding-bottom: 215px;
+}
+
+.catalog-section__title {
+    margin-bottom: 60px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.catalog-row {
+    display: grid;
+    grid-template-columns: var(--columns);
+    gap: 20px;
+    align-items: start;
+}
+
+.catalog-row + .catalog-row {
+    margin-top: 60px;
+}
+
+.catalog-card {
+    min-width: 0;
+}
+
+.catalog-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+}
+
+.catalog-card__details {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.catalog-card__title {
+    font: italic 500 18px/1 var(--font-serif);
+    letter-spacing: -0.04em;
+}
+
+.catalog-card__artist {
+    font-size: 17px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.catalog-card__meta {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    text-align: right;
+    color: var(--color-accent);
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.catalog + .footer .footer__info {
+    border-top: 0;
+}
+
+/* Страница About: первый экран, миссия, сведения о посещении и руководство. */
+.about-hero {
+    padding: 60px 0 100px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-hero .page-intro__title {
+    margin-bottom: 16px;
+}
+
+.about-hero > img {
+    width: 100%;
+    height: auto;
+    margin-top: 60px;
+}
+
+.about-page__heading {
+    margin-bottom: 60px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.about-mission {
+    padding: 60px 0 80px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-mission p {
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+}
+
+.about-mission p + p {
+    margin-top: 24px;
+}
+
+.about-visit {
+    padding: 60px 0 120px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-visit__grid {
+    display: grid;
+    grid-template-columns: 400fr 545fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.about-visit__info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px 20px;
+}
+
+.about-visit__block h3 {
+    margin-bottom: 20px;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.about-visit__block p {
+    color: var(--color-secondary);
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+}
+
+.about-visit__grid > img {
+    width: 100%;
+    height: auto;
+}
+
+.leadership {
+    padding: 60px 0 100px;
+}
+
+.leadership__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 60px 20px;
+}
+
+.leadership__card img {
+    width: 100%;
+    height: auto;
+}
+
+.leadership__name {
+    margin-top: 20px;
+    font-size: 17px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.leadership__card:nth-child(-n + 3) .leadership__name {
+    margin-top: 60px;
+}
+
+.leadership__role {
+    margin-top: 8px;
+    font: italic 15px/1.2 var(--font-serif);
+    letter-spacing: -0.04em;
+}
+
+/* Уточнения размеров по Figma. При одинаковой специфичности селектора более позднее правило заменяет предыдущее. */
+.header__events {
+    padding-bottom: 24px;
+}
+
+.header__events-title,
+.header__event {
+    font-size: 15px;
+    line-height: 18px;
+}
+
+.header__event time {
+    line-height: 20px;
+}
+
+.header__event a {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.hero__title {
+    margin-bottom: 16px;
+}
+
+.hero__image {
+    margin-top: 60px;
+}
+
+.gallery-section__title {
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.gallery-section__list {
+    gap: 20px;
+}
+
+.art-card__image {
+    aspect-ratio: 308 / 223;
+}
+
+.art-card__title {
+    margin-top: 30px;
+    line-height: 1;
+}
+
+.art-card__artist {
+    margin-top: 0;
+}
+
+.calendar {
+    margin-top: 120px;
+    padding-bottom: 120px;
+}
+
+.calendar__list {
+    column-gap: 60px;
+}
+
+.calendar__list + .calendar__title {
+    margin-top: 60px;
+}
+
+.event-card__date {
+    margin-top: 8px;
+    line-height: 20px;
+}
+
+.event-card__type {
+    margin-top: 16px;
+    line-height: 14px;
+}
+
+.page_home .about {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    padding: 60px 0 120px;
+}
+
+.page_home .about__image {
+    aspect-ratio: 462 / 625;
+}
+
+.about__title {
+    margin-bottom: 30px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.about__description {
+    line-height: 1.4;
+}
+
+.footer__title,
+.footer__text,
+.footer__contact {
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+}
+
+.footer__title {
+    margin-bottom: 20px;
+}
+
+.footer__text + .footer__text {
+    margin-top: 12px;
+}
+
+.footer__contact {
+    margin-top: 120px;
+    gap: 12px;
+}
+
+.footer__bottom {
+    padding-bottom: 150px;
+}
+
+.footer__branding {
+    gap: 65px;
+    padding: 80px 10px;
+}
+
+.footer__circle,
+.footer__square {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1;
+}
+
+.footer__square {
+    background: #fff;
+}
+
+.catalog-section:last-child {
+    border-bottom: 0;
+}
+
+.footer__info {
+    gap: 40px;
+    padding-bottom: 150px;
+}
+
+.footer__title {
+    margin-bottom: 16px;
+    line-height: 16px;
+}
+
+.footer__text,
+.footer__contact {
+    line-height: 16px;
+}
+
+.footer__text + .footer__text {
+    margin-top: 16px;
+}
+
+.footer__text > span {
+    display: block;
+}
+
+.footer__text > span + span {
+    margin-top: 16px;
+}
+
+.footer__contact {
+    margin-top: 100px;
+    gap: 16px;
+}
+
+.header__events-title,
+.header__event {
+    letter-spacing: -0.04em;
+}
+
+.header__event a {
+    letter-spacing: -0.02em;
+}
+
+.hero__title {
+    letter-spacing: -0.04em;
+}
+
+.hero__description {
+    letter-spacing: -0.025em;
+}
+
+/* Точная подгонка настольного макета применяется только от 1200px, не затрагивая телефоны и планшеты. */
+@media (min-width: 1200px) {
+    .hero__title,
+    .page-intro__title {
+        line-height: 44px;
+    }
+
+    .hero {
+        padding-bottom: 119px;
+    }
+
+    .gallery-section__header {
+        align-items: center;
+    }
+
+    .art-card__artist {
+        line-height: 20px;
+    }
+
+    .calendar {
+        padding-bottom: 119px;
+    }
+
+    .event-card__type {
+        margin-top: 15px;
+    }
+
+    .page_home .about {
+        border-top: 0;
+        box-shadow: inset 0 1px var(--color-border);
+    }
+
+    .about-hero > img {
+        margin-top: 59px;
+    }
+
+    .about-visit {
+        padding-bottom: 119px;
+    }
+
+    .leadership {
+        padding-bottom: 99px;
+    }
+}
+
+/* Password visibility control stays inside its own field. */
+.password-field {
+    position: relative;
+    min-width: 0;
+}
+.password-field .form__input {
+    padding-right: 76px;
+}
+.password-toggle {
+    position: absolute;
+    right: 1px;
+    top: 1px;
+    bottom: 1px;
+    min-width: 64px;
+    border: 0;
+    background: #fff;
+    color: var(--color-accent);
+    padding: 0 10px;
+    font-size: 14px;
+}
+.password-toggle:hover {
+    text-decoration: underline;
+}
+
+.search-results,
+.feedback-history {
+    display: grid;
+    gap: 20px;
+    margin: 24px 0;
+}
+.search-results li,
+.feedback-history li {
+    padding: 16px;
+    border: 1px solid var(--color-border);
+    overflow-wrap: anywhere;
+}
+.feedback-history p {
+    margin-top: 8px;
+    white-space: pre-wrap;
+}
+
+/* Preserve hidden state when the base form uses display:flex. */
+.form[hidden] {
+    display: none;
+}
+
+.sidebar__account {
+    position: fixed;
+    bottom: 24px;
+    left: 16px;
+    font-size: 15px;
+    color: var(--color-text);
+}
+.account-section {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.account-section .form {
+    max-width: 640px;
+    margin-top: 24px;
+}
+@media (max-width: 767px) {
+    .sidebar__account {
+        position: static;
+        display: block;
+        margin-top: 32px;
+    }
+}

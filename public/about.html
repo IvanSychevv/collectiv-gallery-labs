@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Collectiv Gallery — contemporary art, exhibitions and artist conversations in Brooklyn."
+        />
+        <title>About — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+    <script src="js/ticket-prices.js?v=20261111-shop" defer></script>
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+    </head>
+    <body class="page page_inner">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html">On View</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html" aria-current="page">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">Contacts</a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main about-page" id="main" tabindex="-1">
+                <section class="about-hero">
+                    <h1 class="page-intro__title">About Collectiv</h1>
+                    <p class="page-intro__description">
+                        Nestled in the heart of Brooklyn, our contemporary art gallery is a vibrant
+                        space dedicated to showcasing innovative and thought-provoking works by
+                        emerging and established artists.
+                    </p>
+                    <img
+                        src="images/about-museum.jpg"
+                        alt="Visitors in a contemporary art museum"
+                        width="1930"
+                        height="1396"
+                        loading="lazy"
+                    />
+                </section>
+                <!-- Смысловая секция с миссией галереи. У каждой такой секции есть заголовок. -->
+                <section class="about-mission">
+                    <h2 class="about-page__heading">Our Mission</h2>
+                    <p>
+                        At Collectiv, our mission is to create a space where innovation and
+                        creativity are pushed to the forefront of contemporary art. We aim to
+                        support emerging and established artists whose works challenge norms, spark
+                        dialogue, and explore the complexities of modern life. By curating
+                        thought-provoking exhibitions that span a wide range of mediums and
+                        perspectives, we encourage visitors to question, reflect, and engage with
+                        the art in a way that is both intellectually stimulating and emotionally
+                        resonant.
+                    </p>
+                    <p>
+                        We believe that art has the power to inspire change and foster meaningful
+                        connections, not only within the art world but across diverse communities.
+                        Collectiv is committed to nurturing an environment that is inclusive,
+                        experimental, and forward-thinking—one that welcomes both new ideas and
+                        established voices. Through our exhibitions, artist talks, workshops, and
+                        other dynamic programs, we strive to foster a creative ecosystem that
+                        amplifies underrepresented voices and champions the future of contemporary
+                        art.
+                    </p>
+                </section>
+                <section class="about-visit">
+                    <h2 class="about-page__heading">Visit</h2>
+                    <div class="about-visit__grid">
+                        <div class="about-visit__info">
+                            <div class="about-visit__block">
+                                <h3>Collectiv Gallery</h3>
+                                <p>
+                                    <span>147 Candyland Lane</span>
+                                    <br />
+                                    <span>Brooklyn, NY</span>
+                                    <br />
+                                    <span>11211</span>
+                                </p>
+                            </div>
+                            <div class="about-visit__block">
+                                <h3>Hours</h3>
+                                <p>
+                                    <span>Monday: Closed</span>
+                                    <br />
+                                    <span>Tuesday – Friday:</span>
+                                    <br />
+                                    <span>11:00 AM – 7:00 PM</span>
+                                    <br />
+                                    <span>Saturday – Sunday:</span>
+                                    <br />
+                                    <span>10:00 AM – 8:00 PM</span>
+                                </p>
+                            </div>
+                            <div class="about-visit__block">
+                                <h3>Admission:</h3>
+                                <p>
+                                    <span>General: $15</span>
+                                    <br />
+                                    <span>Students &amp; Seniors: $10</span>
+                                    <br />
+                                    <span>Children under 12: Free</span>
+                                </p>
+                            </div>
+                            <div class="about-visit__block">
+                                <h3>Parking</h3>
+                                <p>
+                                    <span>21st St. Garage</span>
+                                    <br />
+                                    <span>Romain St. Parking</span>
+                                    <br />
+                                    <span>Street parking</span>
+                                </p>
+                            </div>
+                        </div>
+                        <img
+                            src="images/about-visit.jpg"
+                            alt="Gallery building and entrance"
+                            width="1090"
+                            height="1135"
+                            loading="lazy"
+                        />
+                    </div>
+                </section>
+                <!-- Руководство галереи: повторяющиеся карточки сотрудников. -->
+                <section class="leadership">
+                    <h2 class="about-page__heading">Leadership</h2>
+                    <div class="leadership__grid">
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-1.jpg"
+                                alt="Portrait of Emmett King"
+                                width="617"
+                                height="556"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Emmett King</h3>
+                            <p class="leadership__role">Executive Director</p>
+                        </article>
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-2.jpg"
+                                alt="Portrait of Juno Frost"
+                                width="617"
+                                height="556"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Juno Frost</h3>
+                            <p class="leadership__role">Senior Curator</p>
+                        </article>
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-3.jpg"
+                                alt="Portrait of Elias Moore"
+                                width="617"
+                                height="556"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Elias Moore</h3>
+                            <p class="leadership__role">Archive Director</p>
+                        </article>
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-4.jpg"
+                                alt="Portrait of Dax Miller"
+                                width="617"
+                                height="618"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Dax Miller</h3>
+                            <p class="leadership__role">Communications Director</p>
+                        </article>
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-5.jpg"
+                                alt="Portrait of Quinn Beck"
+                                width="617"
+                                height="618"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Quinn Beck</h3>
+                            <p class="leadership__role">Events Director</p>
+                        </article>
+                        <article class="leadership__card">
+                            <img
+                                src="images/leadership-6.jpg"
+                                alt="Portrait of Gia Stone"
+                                width="617"
+                                height="618"
+                                loading="lazy"
+                            />
+                            <h3 class="leadership__name">Gia Stone</h3>
+                            <p class="leadership__role">Chief Investment Officer</p>
+                        </article>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <!-- Общий подвал: контакты галереи, часы работы, социальные ссылки и логотипы. -->
+        <footer class="footer">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h2 class="footer__title">Collectiv Gallery</h2>
+                    <address class="footer__text">
+                        <span>147 Candyland Lane,</span>
+                        <span>Brooklyn, NY</span>
+                        <span>11211</span>
+                    </address>
+                    <div class="footer__contact">
+                        <a href="tel:+16465554567">(646) 555-4567</a>
+                        <a href="mailto:hello@figma.com">hello@figma.com</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Hours:</h2>
+                    <p class="footer__text">Monday: Closed</p>
+                    <p class="footer__text">
+                        Tuesday – Friday:
+                        <br />
+                        11:00 AM – 7:00 PM
+                    </p>
+                    <p class="footer__text">
+                        Saturday – Sunday:
+                        <br />
+                        10:00 AM – 8:00 PM
+                    </p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Admission:</h2>
+                    <p class="footer__text" data-admission-price="general">General: $15</p>
+                    <p class="footer__text" data-admission-price="concession">Students &amp; Seniors: $10</p>
+                    <p class="footer__text" data-admission-price="child">Children under 12: Free</p>
+                </div>
+                <div class="footer__column">
+                    <h2 class="footer__title">Membership</h2>
+                    <p class="footer__text">
+                        Saturday and Sunday mornings from 9:30 to 10:30 a.m., select galleries are
+                        open to members and their guests only.
+                    </p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <ul class="footer__socials">
+                    <li><a href="https://x.com/figma">Twitter</a></li>
+                    <li><a href="https://www.instagram.com/figma/">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/figmadesign/">Facebook</a></li>
+                </ul>
+                <div class="footer__legal">
+                    <p>©All Rights Reserved</p>
+                    <a href="contacts.html#privacy">Accessibility</a>
+                    <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+                </div>
+            </div>
+            <div class="footer__branding" aria-hidden="true">
+                <div class="footer__circle">
+                    <img src="images/collectiv-white.svg" alt="" width="225" height="56" />
+                </div>
+                <div class="footer__square">
+                    <img src="images/collectiv-arrow.svg" alt="" width="38" height="23" />
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

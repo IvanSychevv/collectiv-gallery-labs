@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Viewport позволяет адаптивным стилям учитывать настоящую ширину экрана телефона. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Manage your Collectiv Gallery account."
+        />
+        <title>Account — Collectiv Gallery</title>
+        <!-- Порядок CSS: шрифты, общие настройки, оформление блоков, адаптивность. -->
+        <link rel="stylesheet" href="css/fonts.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/global.css?v=20261111-cyrillic" />
+        <link rel="stylesheet" href="css/style.css?v=20261110-4" />
+        <link rel="stylesheet" href="css/responsive.css?v=20261028-5" />
+        <link rel="stylesheet" href="css/account.css?v=20261111-history-align" />
+        <!-- defer запускает JavaScript после разбора HTML, когда элементы страницы уже доступны. -->
+        <script src="js/script.js?v=20261111-auth-reload" defer></script>
+        <script src="js/account.js?v=20261111-history-showing" defer></script>
+        <link rel="stylesheet" href="css/artwork-history.css?v=20261111-2" />
+        <link rel="stylesheet" href="css/reviews.css?v=20261111-1" />
+        <link rel="stylesheet" href="css/ticket-cart.css?v=20261111-hide-empty" />
+    <script src="js/ticket-cart.js?v=20261111-hide-empty" defer></script>
+    </head>
+    <body class="page page_inner">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <!-- Шапка: логотип ведёт на главную; на телефоне здесь появляется кнопка меню. -->
+        <header class="header">
+            <a class="header__logo" href="index.html" aria-label="Collectiv Gallery home">
+                <img src="images/collectiv-logo.svg" alt="Collectiv logo" width="61" height="16" />
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </header>
+        <div class="layout">
+            <!-- Общее меню сайта. href задаёт адрес перехода, aria-current отмечает текущую страницу. -->
+            <nav class="sidebar" id="main-nav" aria-label="Main navigation">
+                <ul class="sidebar__list">
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="exhibitions.html">On View</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="about.html">About</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="artists.html">Artists</a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a class="sidebar__link" href="contacts.html">
+                            Contacts
+                        </a>
+                    </li>
+                </ul>
+                <a class="sidebar__ticket" href="tickets.html">Tickets</a>
+                <a class="sidebar__account" href="/account.html" aria-current="page">Account</a>
+            </nav>
+            <!-- Основное содержимое этой страницы. На странице должен быть один main. -->
+            <main class="main" id="main" tabindex="-1">
+                <section class="page-intro">
+                    <h1 class="page-intro__title">Account</h1>
+                    <p class="page-intro__description">Your profile, tickets and reviews.</p>
+                </section>
+                <p><a class="text-link" id="account-admin-link" href="/admin.html" hidden>Open Admin ↗</a></p>
+                <p id="account-page-status" class="form__status" role="status">Loading your account…</p>
+                <div id="account-content" hidden>
+                    <section class="account-section" aria-labelledby="profile-title">
+                        <h2 class="gallery-section__title" id="profile-title">Profile</h2>
+                        <form class="form" id="profile-form">
+                            <div class="form__field">
+                                <label class="form__label" for="profile-name">Name</label>
+                                <input class="form__input" id="profile-name" name="name" readonly required minlength="3" maxlength="50" autocomplete="nickname" />
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="profile-email">Email</label>
+                                <input class="form__input" id="profile-email" name="email" readonly type="email" required maxlength="255" autocomplete="email" />
+                            </div>
+                            <div class="profile-actions">
+                                <button class="button button_primary" id="profile-edit" type="button" aria-controls="profile-name profile-email" aria-expanded="false">Edit profile ↗</button>
+                                <button class="button button_primary" id="profile-save" type="submit" hidden>Save changes ↗</button>
+                                <button class="profile-cancel" id="profile-cancel" type="button" hidden>Cancel</button>
+                            </div>
+                            <p class="form__status" role="status" aria-live="polite"></p>
+                        </form>
+                    </section>
+                    <section class="account-section" aria-labelledby="password-title">
+                        <h2 class="gallery-section__title" id="password-title">Change password</h2>
+                        <form class="form" id="password-form">
+                            <fieldset class="password-fields" id="password-fields" disabled hidden>
+                            <div class="form__field">
+                                <label class="form__label" for="account-current-password">Current password</label>
+                                <input class="form__input" id="account-current-password" name="current_password" type="password" required autocomplete="current-password" />
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="account-new-password">New password</label>
+                                <input class="form__input" id="account-new-password" name="password" type="password" required minlength="8" autocomplete="new-password" aria-describedby="account-password-hint" />
+                            </div>
+                            <p class="form__hint" id="account-password-hint">At least 8 characters.</p>
+                            <div class="form__field">
+                                <label class="form__label" for="account-confirm-password">Confirm new password</label>
+                                <input class="form__input" id="account-confirm-password" name="password_confirm" type="password" required minlength="8" autocomplete="new-password" />
+                            </div>
+                            </fieldset>
+                            <div class="profile-actions">
+                                <button class="button button_primary" id="password-edit" type="button" aria-controls="password-fields" aria-expanded="false">Change password ↗</button>
+                                <button class="button button_primary" id="password-save" type="submit" hidden>Save password ↗</button>
+                                <button class="profile-cancel" id="password-cancel" type="button" hidden>Cancel</button>
+                            </div>
+                            <p class="form__status" role="status" aria-live="polite"></p>
+                        </form>
+                    </section>
+                    <section class="account-section" aria-labelledby="account-messages-title">
+                        <h2 class="gallery-section__title" id="account-messages-title">Your reviews</h2>
+                        <p id="account-messages-status" role="status"></p>
+                        <ul class="feedback-history" id="account-messages"></ul>
+                    </section>
+                    <section class="account-section" aria-labelledby="orders-title">
+                        <h2 class="gallery-section__title" id="orders-title">Your tickets</h2>
+                        <p id="account-orders-status" role="status"></p>
+                        <ul class="feedback-history" id="account-orders"></ul>
+                    </section>
+                    <section class="account-section" aria-labelledby="actions-title">
+                        <h2 class="gallery-section__title" id="actions-title">Activity</h2>
+                        <p id="account-actions-status" role="status"></p>
+                        <ul class="feedback-history" id="account-actions"></ul>
+                    </section>
+                    <section class="account-section" aria-label="Sign out">
+                        <button class="button button_primary" id="account-signout" type="button">Sign out ↗</button>
+                        <p id="account-signout-status" class="form__status" role="status"></p>
+                    </section>
+                </div>
+                <noscript>Please enable JavaScript to use your account.</noscript>
+            </main>
+        </div>
+        <footer class="account-footer">
+            <p>© Collectiv Gallery</p>
+            <a href="documents/privacy-policy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                    <a href="documents/privacy-policy.pdf" download="collectiv-privacy-policy.pdf">Download policy</a>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "1",
+    "alias": "lena-koval",
+    "name": "Lena Koval",
+    "description": "Selected work: Eclipsed Horizons.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "2",
+    "alias": "miles-grant",
+    "name": "Miles Grant",
+    "description": "Selected work: Nighttime Reverie.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "3",
+    "alias": "sienna-mori",
+    "name": "Sienna Mori",
+    "description": "Selected works: Tidal Memory, Gym Floor.",
+    "discipline": "Painting & Drawing / Photography"
+  },
+  {
+    "id": "4",
+    "alias": "harper-quinn",
+    "name": "Harper Quinn",
+    "description": "Selected work: Digital Afterglow.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "5",
+    "alias": "simone-lee",
+    "name": "Simone Lee",
+    "description": "Selected work: Absence, Presence.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "6",
+    "alias": "kellen-vargas",
+    "name": "Kellen Vargas",
+    "description": "Selected work: Turbulent Flow.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "7",
+    "alias": "dominic-ward",
+    "name": "Dominic Ward",
+    "description": "Selected work: Urban Disruption.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "8",
+    "alias": "zane-wilder",
+    "name": "Zane Wilder",
+    "description": "Selected work: Electric Bloom.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "9",
+    "alias": "nova-pierce",
+    "name": "Nova Pierce",
+    "description": "Selected work: Fractured Light.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "10",
+    "alias": "orion-fisk",
+    "name": "Orion Fisk",
+    "description": "Selected work: Synaptic Pulse.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "11",
+    "alias": "aiden-cross",
+    "name": "Aiden Cross",
+    "description": "Selected work: Shifting Skies.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "12",
+    "alias": "mira-blackwell",
+    "name": "Mira Blackwell",
+    "description": "Selected work: Invisible Layers.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "13",
+    "alias": "skylar-faye",
+    "name": "Skylar Faye",
+    "description": "Selected work: Gardener.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "14",
+    "alias": "calla-grey",
+    "name": "Calla Grey",
+    "description": "Selected work: Labyrinth of Silence.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "15",
+    "alias": "roman-knight",
+    "name": "Roman Knight",
+    "description": "Selected work: Silent Paradox.",
+    "discipline": "Painting & Drawing"
+  },
+  {
+    "id": "16",
+    "alias": "elijah-ruiz",
+    "name": "Elijah Ruiz",
+    "description": "Selected work: Urban Mirage.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "17",
+    "alias": "cassia-storm",
+    "name": "Cassia Storm",
+    "description": "Selected work: Big Biscuit.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "18",
+    "alias": "nova-stroud",
+    "name": "Nova Stroud",
+    "description": "Selected work: Cracks in the Fabric.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "19",
+    "alias": "allegra-holt",
+    "name": "Allegra Holt",
+    "description": "Selected work: Back Ink.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "20",
+    "alias": "asher-cole",
+    "name": "Asher Cole",
+    "description": "Selected work: Beneath the Surface.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "21",
+    "alias": "lyla-avery",
+    "name": "Lyla Avery",
+    "description": "Selected work: Embrace.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "22",
+    "alias": "leo-carter",
+    "name": "Leo Carter",
+    "description": "Selected work: The Quiet Riot.",
+    "discipline": "Photography"
+  },
+  {
+    "id": "23",
+    "alias": "roman-ashford",
+    "name": "Roman Ashford",
+    "description": "Selected work: Tension.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "24",
+    "alias": "finn-larson",
+    "name": "Finn Larson",
+    "description": "Selected work: Awake.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "25",
+    "alias": "sage-andrew",
+    "name": "Sage Andrew",
+    "description": "Selected work: Disrupted Eden.",
+    "discipline": "Sculpture"
+  },
+  {
+    "id": "26",
+    "alias": "zia-ward",
+    "name": "Zia Ward",
+    "description": "Selected work: Convergence of Time.",
+    "discipline": "Sculpture"
+  }
+]
